@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Halaman Tidak Ditemukan | SMK Bangun Nusa Bangsa</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/jpeg" href="images/logo-smk-bnb.jpg">
+  <style>
+    .error-hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      padding: 40px 20px;
+    }
+    .error-code {
+      font-family: var(--font-heading);
+      font-size: clamp(6rem, 15vw, 12rem);
+      font-weight: 900;
+      line-height: 1;
+      background: linear-gradient(135deg, var(--accent-cyan), var(--primary-blue), #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 50px rgba(0, 242, 254, 0.4);
+      margin-bottom: 10px;
+    }
+    .error-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+    .error-desc {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      max-width: 540px;
+      margin: 0 auto 36px;
+    }
+    .error-actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="techCanvas" class="tech-canvas" aria-hidden="true"></canvas>
+
+  <div class="error-hero">
+    <div class="container">
+      <div class="glass-panel" style="max-width: 700px; margin: 0 auto; padding: 60px 30px;">
+        <div class="logo-symbol" style="margin: 0 auto 20px; width: 64px; height: 64px;">
+          <img src="images/logo-smk-bnb.jpg" alt="Logo SMK Bangun Nusa Bangsa" class="logo-img">
+        </div>
+        <div class="error-code">404</div>
+        <h1 class="error-title">Halaman Tidak Ditemukan</h1>
+        <p class="error-desc">
+          Maaf, halaman atau dokumen portal sekolah yang Anda cari tidak tersedia atau sedang dalam proses pembaruan sistem teknologi kami.
+        </p>
+        <div class="error-actions">
+          <a href="index.html" class="btn btn-primary btn-lg btn-glow">
+            <i class="fa-solid fa-house"></i> Kembali ke Beranda
+          </a>
+          <a href="index.html#kontak" class="btn btn-outline btn-lg">
+            <i class="fa-solid fa-headset"></i> Layanan Bantuan
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

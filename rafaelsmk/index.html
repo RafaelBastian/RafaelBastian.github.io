@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>SMK Bangun Nusa Bangsa | Sekolah Pusat Keunggulan & Teknologi Masa Depan</title>
+  <meta name="description" content="Website Resmi SMK Bangun Nusa Bangsa - Mencetak Generasi Kompeten, Berkarakter, dan Siap Menghadapi Masa Depan dengan Program Unggulan TKJ, TKR, dan Akuntansi.">
+  <meta name="keywords" content="SMK Bangun Nusa Bangsa, SMK Terbaik, TKJ, TKR, Akuntansi, PPDB 2026, Vokasi Unggulan, Sekolah Kejuruan">
+  <meta name="author" content="SMK Bangun Nusa Bangsa">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="SMK Bangun Nusa Bangsa - Pusat Keunggulan Vokasi">
+  <meta property="og:description" content="Mencetak Generasi Kompeten, Berkarakter, dan Siap Menghadapi Masa Depan. Program Keahlian: TKJ, TKR, Akuntansi.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/gedung-pusat-keunggulan.jpg">
+
+  <!-- Google Fonts: Plus Jakarta Sans, Outfit, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Pro / Free CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/jpeg" href="images/logo-smk-bnb.jpg">
+</head>
+<body>
+
+  <!-- ================= PRELOADER ================= -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo-wrap">
+        <div class="preloader-shield">
+          <img src="images/logo-smk-bnb.jpg" alt="Logo SMK Bangun Nusa Bangsa" class="preloader-logo-img">
+        </div>
+        <div class="preloader-pulse"></div>
+      </div>
+      <h2 class="preloader-title">SMK BANGUN NUSA BANGSA</h2>
+      <p class="preloader-subtitle">Memuat Sistem Portal Sekolah Cerdas...</p>
+      <div class="preloader-bar-bg">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+      <span class="preloader-percent" id="preloaderPercent">0%</span>
+    </div>
+  </div>
+
+  <!-- ================= SCROLL PROGRESS BAR ================= -->
+  <div class="scroll-progress-container" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- ================= CANVAS BACKGROUND ================= -->
+  <canvas id="techCanvas" class="tech-canvas" aria-hidden="true"></canvas>
+
+  <!-- ================= TOP ANNOUNCEMENT BAR ================= -->
+  <div class="topbar">
+    <div class="container topbar-container">
+      <div class="topbar-left">
+        <span class="badge-pulse"><span class="pulse-dot"></span> PPDB TA 2026/2027 TELAH DIBUKA!</span>
+        <span class="topbar-info"><i class="fa-solid fa-calendar-check"></i> Gelombang 1: Diskon Biaya Pendidikan 25%</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+6221888999" class="topbar-link"><i class="fa-solid fa-phone"></i> (021) 8889-9900</a>
+        <a href="mailto:info@smkbangunnusabangsa.sch.id" class="topbar-link"><i class="fa-solid fa-envelope"></i> info@smkbangunnusabangsa.sch.id</a>
+        <div class="theme-switch-btn" id="themeToggle" title="Ganti Tema (Dark/Light)" role="button" tabindex="0" aria-label="Toggle Theme">
+          <i class="fa-solid fa-sun icon-sun"></i>
+          <i class="fa-solid fa-moon icon-moon"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="header" id="navbar">
+    <div class="container navbar-container">
+      <!-- Brand Logo -->
+      <a href="#beranda" class="brand-logo" aria-label="Beranda SMK Bangun Nusa Bangsa">
+        <div class="logo-symbol">
+          <img src="images/logo-smk-bnb.jpg" alt="Logo SMK Bangun Nusa Bangsa" class="logo-img">
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">SMK BANGUN NUSA BANGSA</span>
+          <span class="logo-tagline">Pusat Keunggulan Vokasi</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#beranda" class="nav-link active"><i class="fa-solid fa-house-chimney"></i> Beranda</a></li>
+          <li class="nav-item"><a href="#profil" class="nav-link"><i class="fa-solid fa-school"></i> Profil</a></li>
+          <li class="nav-item"><a href="#jurusan" class="nav-link"><i class="fa-solid fa-laptop-code"></i> Jurusan</a></li>
+          <li class="nav-item"><a href="#keunggulan" class="nav-link"><i class="fa-solid fa-award"></i> Keunggulan</a></li>
+          <li class="nav-item"><a href="#fasilitas" class="nav-link"><i class="fa-solid fa-building-columns"></i> Fasilitas</a></li>
+          <li class="nav-item"><a href="#prestasi" class="nav-link"><i class="fa-solid fa-trophy"></i> Prestasi</a></li>
+          <li class="nav-item"><a href="#berita" class="nav-link"><i class="fa-solid fa-newspaper"></i> Berita</a></li>
+          <li class="nav-item"><a href="#galeri" class="nav-link"><i class="fa-solid fa-images"></i> Galeri</a></li>
+          <li class="nav-item"><a href="#kontak" class="nav-link"><i class="fa-solid fa-headset"></i> Kontak</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <button class="btn-search-trigger" id="searchTriggerBtn" title="Cari Informasi..." aria-label="Cari Informasi">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="btn btn-primary btn-glow btn-ppdb-nav btn-open-ppdb" id="navPpdbBtn">
+          <span class="btn-icon"><i class="fa-solid fa-user-plus"></i></span>
+          <span>PPDB Online</span>
+          <span class="sparkle-effect"></span>
+        </button>
+        <!-- Mobile Menu Toggle Button -->
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Buka Menu Navigasi" aria-expanded="false">
+          <span class="bar bar-1"></span>
+          <span class="bar bar-2"></span>
+          <span class="bar bar-3"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-logo">
+        <img src="images/logo-smk-bnb.jpg" alt="Logo SMK BNB" class="drawer-logo-img">
+        <span>SMK BNB PORTAL</span>
+      </div>
+      <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Tutup Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <ul class="mobile-nav-list">
+        <li><a href="#beranda" class="mobile-nav-link active"><i class="fa-solid fa-house-chimney"></i> Beranda</a></li>
+        <li><a href="#profil" class="mobile-nav-link"><i class="fa-solid fa-school"></i> Profil Sekolah</a></li>
+        <li><a href="#jurusan" class="mobile-nav-link"><i class="fa-solid fa-laptop-code"></i> Program Keahlian</a></li>
+        <li><a href="#keunggulan" class="mobile-nav-link"><i class="fa-solid fa-award"></i> Keunggulan</a></li>
+        <li><a href="#fasilitas" class="mobile-nav-link"><i class="fa-solid fa-building-columns"></i> Fasilitas</a></li>
+        <li><a href="#prestasi" class="mobile-nav-link"><i class="fa-solid fa-trophy"></i> Prestasi Siswa</a></li>
+        <li><a href="#berita" class="mobile-nav-link"><i class="fa-solid fa-newspaper"></i> Berita & Artikel</a></li>
+        <li><a href="#galeri" class="mobile-nav-link"><i class="fa-solid fa-images"></i> Galeri Foto</a></li>
+        <li><a href="#kontak" class="mobile-nav-link"><i class="fa-solid fa-headset"></i> Kontak & Peta</a></li>
+      </ul>
+      <div class="mobile-drawer-cta">
+        <button class="btn btn-primary btn-block btn-glow btn-open-ppdb">
+          <i class="fa-solid fa-rocket"></i> Daftar PPDB Online 2026
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="main-content">
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section" id="beranda">
+      <div class="hero-cyber-grid"></div>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="container hero-container">
+        <!-- Hero Text Column -->
+        <div class="hero-content" data-aos="fade-up">
+          <div class="hero-badge">
+            <span class="badge-icon"><i class="fa-solid fa-atom"></i></span>
+            <span class="badge-text">Sekolah Vokasi Berbasis Teknologi Industri 4.0</span>
+          </div>
+          <h1 class="hero-title">
+            SMK BANGUN <br>
+            <span class="text-gradient">NUSA BANGSA</span>
+          </h1>
+          <p class="hero-subtitle">
+            <span class="quote-mark">“</span>Mencetak Generasi Kompeten, Berkarakter, dan Siap Menghadapi Masa Depan.<span class="quote-mark">”</span>
+          </p>
+          <p class="hero-description">
+            Lembaga pendidikan kejuruan Pusat Keunggulan yang memadukan kurikulum industri modern, penguasaan teknologi mutakhir, integritas karakter, dan kesiapan karir global.
+          </p>
+
+          <!-- Dual CTA Buttons -->
+          <div class="hero-buttons">
+            <button class="btn btn-primary btn-lg btn-glow btn-open-ppdb">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Daftar PPDB Sekarang</span>
+              <i class="fa-solid fa-arrow-right btn-arrow"></i>
+            </button>
+            <a href="#profil" class="btn btn-outline btn-lg btn-glass">
+              <i class="fa-solid fa-compass"></i>
+              <span>Jelajahi Sekolah</span>
+            </a>
+          </div>
+
+          <!-- Hero Quick Stats Ticker -->
+          <div class="hero-ticker">
+            <div class="ticker-item">
+              <i class="fa-solid fa-circle-check text-cyan"></i>
+              <span>Akreditasi <strong>A (Unggul)</strong></span>
+            </div>
+            <div class="ticker-divider"></div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-handshake-angle text-blue"></i>
+              <span><strong>50+</strong> Mitra Industri</span>
+            </div>
+            <div class="ticker-divider"></div>
+            <div class="ticker-item">
+              <i class="fa-solid fa-briefcase text-cyan"></i>
+              <span><strong>98%</strong> Keterserapan Kerja</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Column -->
+        <div class="hero-visual" data-aos="fade-left">
+          <div class="hero-card-stack">
+            <!-- Main Hero Tech Visual -->
+            <div class="hero-main-card glass-panel">
+              <div class="card-tech-border"></div>
+              <div class="hero-image-wrapper">
+                <img src="images/gedung-pusat-keunggulan.jpg" alt="Kampus SMK Bangun Nusa Bangsa" class="hero-img" loading="eager">
+                <div class="hero-image-overlay"></div>
+              </div>
+              <div class="hero-card-caption">
+                <div class="caption-icon"><i class="fa-solid fa-award"></i></div>
+                <div>
+                  <h4>Pusat Keunggulan Vokasi</h4>
+                  <p>Kurikulum selaras industri dengan fasilitas praktik modern berstandar nasional.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Glass Badges -->
+            <div class="floating-badge badge-top-right float-anim-1">
+              <div class="badge-icon-box bg-cyan">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+              <div class="badge-content">
+                <span class="badge-label">Smart Lab & AI</span>
+                <span class="badge-val">Teknologi 2026</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-left float-anim-2">
+              <div class="badge-icon-box bg-blue">
+                <i class="fa-solid fa-certificate"></i>
+              </div>
+              <div class="badge-content">
+                <span class="badge-label">Sertifikasi BNSP</span>
+                <span class="badge-val">Standar Nasional</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-side-card float-anim-3">
+              <div class="badge-icon-box bg-purple">
+                <i class="fa-solid fa-bolt"></i>
+              </div>
+              <div class="badge-content">
+                <span class="badge-label">Teaching Factory</span>
+                <span class="badge-val">100% Praktik Nyata</span>
+              </div>
+            </div>
+
+            <!-- Glowing Cyber Circle decoration -->
+            <div class="cyber-ring ring-1"></div>
+            <div class="cyber-ring ring-2"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Scroll Indicator -->
+      <a href="#profil" class="hero-scroll-indicator" aria-label="Scroll ke Bawah">
+        <span>Scroll Menjelajah</span>
+        <div class="mouse-icon">
+          <div class="wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- ================= PROFIL SEKOLAH (TENTANG KAMI) ================= -->
+    <section class="section section-profil" id="profil">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag"><i class="fa-solid fa-school"></i> TENTANG KAMI</span>
+          <h2 class="section-title">Membangun Masa Depan Gemilang <br><span class="text-gradient">Melalui Pendidikan Vokasi Modern</span></h2>
+          <p class="section-desc">Mengenal lebih dekat visi, komitmen, dan ekosistem pendidikan di SMK Bangun Nusa Bangsa.</p>
+        </div>
+
+        <div class="profil-grid">
+          <!-- Left Column: Gambar Asli Gedung Pusat Keunggulan Vokasi -->
+          <div class="profil-visual" data-aos="fade-right">
+            <div class="profil-img-card glass-panel">
+              <div class="profil-img-wrap">
+                <img src="images/gedung-pusat-keunggulan.jpg" alt="Gedung Kampus SMK Bangun Nusa Bangsa - Pusat Keunggulan Vokasi" class="profil-img">
+                <div class="profil-img-badge">
+                  <img src="images/logo-smk-bnb.jpg" alt="Logo SMK Bangun Nusa Bangsa" class="mini-badge-logo">
+                  <span>Pusat Keunggulan Vokasi</span>
+                </div>
+              </div>
+              <div class="principal-quote">
+                <div class="quote-avatar">
+                  <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop" alt="Kepala Sekolah">
+                </div>
+                <div class="quote-text">
+                  <p class="quote-phrase">"Kami tidak hanya mendidik keterampilan teknis, namun menempa mental juara, integritas, dan adaptabilitas siswa dalam menghadapi revolusi digital global."</p>
+                  <strong class="quote-name">Drs. H. Hendra Kusuma, M.T.</strong>
+                  <span class="quote-role">Kepala Sekolah SMK Bangun Nusa Bangsa</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Vision, Mission & Core Values -->
+          <div class="profil-content" data-aos="fade-left">
+            <div class="about-lead">
+              <h3 class="lead-title">Menciptakan Lulusan Siap Kerja, Berdaya Saing Global & Berakhlak Mulia</h3>
+              <p>
+                <strong>SMK Bangun Nusa Bangsa</strong> adalah institusi pendidikan menengah kejuruan Pusat Keunggulan yang berdedikasi menciptakan lulusan unggulan. Dengan integrasi kurikulum industri terkini, laboratorium berteknologi canggih, serta program Teaching Factory (TEFA), kami memastikan setiap siswa siap terjun ke dunia kerja maupun melanjutkan ke jenjang pendidikan tinggi.
+              </p>
+            </div>
+
+            <!-- Vision Mission Tabs -->
+            <div class="profil-tabs">
+              <div class="tab-headers" role="tablist">
+                <button class="tab-btn active" data-tab="visi" role="tab" aria-selected="true"><i class="fa-solid fa-eye"></i> Visi Sekolah</button>
+                <button class="tab-btn" data-tab="misi" role="tab" aria-selected="false"><i class="fa-solid fa-bullseye"></i> Misi Sekolah</button>
+                <button class="tab-btn" data-tab="nilai" role="tab" aria-selected="false"><i class="fa-solid fa-gem"></i> Nilai Utama (BNB)</button>
+              </div>
+
+              <div class="tab-panes">
+                <!-- Visi Pane -->
+                <div class="tab-pane active" id="pane-visi" role="tabpanel">
+                  <div class="pane-box">
+                    <p class="vision-text">
+                      <i class="fa-solid fa-quote-left text-cyan"></i>
+                      Menjadi Sekolah Menengah Kejuruan Pusat Keunggulan yang berstandar internasional, berwawasan teknologi masa depan, mandiri, berkarakter luhur, dan berdaya saing global pada tahun 2030.
+                    </p>
+                    <div class="vision-points">
+                      <div class="v-point"><i class="fa-solid fa-check-circle text-cyan"></i> Terakreditasi Unggul A</div>
+                      <div class="v-point"><i class="fa-solid fa-check-circle text-cyan"></i> Standar Manajemen Mutu ISO 9001:2015</div>
+                      <div class="v-point"><i class="fa-solid fa-check-circle text-cyan"></i> Lembaga Sertifikasi Profesi (LSP-P1) BNSP</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Misi Pane -->
+                <div class="tab-pane" id="pane-misi" role="tabpanel">
+                  <ul class="mission-list">
+                    <li><span class="m-num">01</span><span>Menyelenggarakan proses pembelajaran vokasi berbasis teknologi tinggi dan relevan dengan kebutuhan industri.</span></li>
+                    <li><span class="m-num">02</span><span>Membina pembentukan karakter siswa yang berintegritas, disiplin, berjiwa wirausaha (entrepreneurship), dan beriman.</span></li>
+                    <li><span class="m-num">03</span><span>Mengembangkan jejaring kemitraan strategis dengan dunia usaha dan industri (DUDI) skala nasional & multinasional.</span></li>
+                    <li><span class="m-num">04</span><span>Menyediakan sarana dan prasarana laboratorium berteknologi modern setara standar industri Society 5.0.</span></li>
+                  </ul>
+                </div>
+
+                <!-- Nilai Utama Pane -->
+                <div class="tab-pane" id="pane-nilai" role="tabpanel">
+                  <div class="values-grid">
+                    <div class="val-card">
+                      <div class="val-icon"><i class="fa-solid fa-shield-heart"></i></div>
+                      <h4>B - Berkarakter</h4>
+                      <p>Menjunjung tinggi etika, kejujuran, disiplin, dan tanggung jawab sosial.</p>
+                    </div>
+                    <div class="val-card">
+                      <div class="val-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                      <h4>N - Nyata Inovasinya</h4>
+                      <p>Kreatif dalam memecahkan masalah dengan teknologi dan solusi terapan.</p>
+                    </div>
+                    <div class="val-card">
+                      <div class="val-icon"><i class="fa-solid fa-award"></i></div>
+                      <h4>B - Berprestasi Unggul</h4>
+                      <p>Berorientasi pada pencapaian prestasi akademik dan kompetensi keahlian.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Button -->
+            <div class="profil-action">
+              <button class="btn btn-primary btn-glow" id="btnProfilModal">
+                <i class="fa-solid fa-file-lines"></i> Selengkapnya Tentang Sekolah
+              </button>
+              <a href="#jurusan" class="btn btn-outline">
+                <i class="fa-solid fa-list-check"></i> Lihat Program Keahlian
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROGRAM KEAHLIAN (JURUSAN) ================= -->
+    <section class="section section-jurusan" id="jurusan">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag"><i class="fa-solid fa-laptop-code"></i> PROGRAM KEAHLIAN</span>
+          <h2 class="section-title">3 Program Keahlian Unggulan <br><span class="text-gradient">Mempersiapkan Karir Masa Depan</span></h2>
+          <p class="section-desc">Pilihan jurusan vokasi masa kini dengan kurikulum terpadu industri dan sertifikasi profesi resmi.</p>
+        </div>
+
+        <div class="jurusan-grid">
+
+          <!-- JURUSAN 1: TKJ (DENGAN LOGO ASLI TKJ) -->
+          <div class="jurusan-card glass-panel" data-major="tkj" data-aos="fade-up" data-aos-delay="100">
+            <div class="jurusan-card-glow glow-cyan"></div>
+            <div class="jurusan-card-header">
+              <div class="jurusan-icon-wrap icon-tkj">
+                <img src="images/logo-tkj.jpg" alt="Logo Teknik Komputer dan Jaringan SMK Bangun Nusa Bangsa" class="jurusan-logo-img">
+              </div>
+              <div class="jurusan-badge-code">TKJ</div>
+            </div>
+            <div class="jurusan-card-body">
+              <span class="jurusan-dept"><i class="fa-solid fa-microchip"></i> Teknologi Informasi & Jaringan</span>
+              <h3 class="jurusan-name">Teknik Komputer dan Jaringan</h3>
+              <p class="jurusan-desc">
+                Program keahlian yang membekali siswa dengan kemampuan komputer, jaringan, server, sistem operasi, keamanan jaringan, troubleshooting, cloud computing, dan teknologi informasi mutakhir.
+              </p>
+
+              <!-- Competency Pills -->
+              <div class="jurusan-skills">
+                <span class="skill-pill"><i class="fa-solid fa-server"></i> Server Admin</span>
+                <span class="skill-pill"><i class="fa-solid fa-shield-virus"></i> Cyber Security</span>
+                <span class="skill-pill"><i class="fa-solid fa-wifi"></i> Cisco / Mikrotik</span>
+                <span class="skill-pill"><i class="fa-solid fa-cloud"></i> Cloud Tech</span>
+              </div>
+
+              <!-- Career Prospects Preview -->
+              <div class="jurusan-careers">
+                <span class="career-label"><i class="fa-solid fa-briefcase"></i> Prospek Karir:</span>
+                <p>Network Engineer, DevOps Assistant, Cloud Architect, IT Support Specialist, System Administrator.</p>
+              </div>
+            </div>
+            <div class="jurusan-card-footer">
+              <button class="btn btn-outline-cyan btn-block btn-open-major" data-major-id="tkj">
+                <span>Pelajari Lebih Lanjut</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- JURUSAN 2: TKR (DENGAN LOGO ASLI TKR) -->
+          <div class="jurusan-card glass-panel" data-major="tkr" data-aos="fade-up" data-aos-delay="200">
+            <div class="jurusan-card-glow glow-blue"></div>
+            <div class="jurusan-card-header">
+              <div class="jurusan-icon-wrap icon-tkr">
+                <img src="images/logo-tkr.jpg" alt="Logo Teknik Kendaraan Ringan SMK Bangun Nusa Bangsa" class="jurusan-logo-img">
+              </div>
+              <div class="jurusan-badge-code">TKR</div>
+            </div>
+            <div class="jurusan-card-body">
+              <span class="jurusan-dept"><i class="fa-solid fa-wrench"></i> Teknik Otomotif & Mekatronika</span>
+              <h3 class="jurusan-name">Teknik Kendaraan Ringan</h3>
+              <p class="jurusan-desc">
+                Program keahlian yang membekali siswa dengan keterampilan perawatan, perbaikan, diagnosis sistem injeksi elektronik (EFI), mekatronika mobil, engine overhaul, dan teknologi kendaraan modern.
+              </p>
+
+              <!-- Competency Pills -->
+              <div class="jurusan-skills">
+                <span class="skill-pill"><i class="fa-solid fa-gears"></i> Engine Overhaul</span>
+                <span class="skill-pill"><i class="fa-solid fa-laptop-medical"></i> Scanner Diagnosis</span>
+                <span class="skill-pill"><i class="fa-solid fa-car-battery"></i> Sistem EFI & EV</span>
+                <span class="skill-pill"><i class="fa-solid fa-snowflake"></i> AC & Kelistrikan</span>
+              </div>
+
+              <!-- Career Prospects Preview -->
+              <div class="jurusan-careers">
+                <span class="career-label"><i class="fa-solid fa-briefcase"></i> Prospek Karir:</span>
+                <p>Automotive Diagnostician, Service Advisor, Teknisi Resmi ATPM, Wirausaha Bengkel Modern.</p>
+              </div>
+            </div>
+            <div class="jurusan-card-footer">
+              <button class="btn btn-outline-blue btn-block btn-open-major" data-major-id="tkr">
+                <span>Pelajari Lebih Lanjut</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- JURUSAN 3: AKL (DENGAN LOGO ASLI AKUNTANSI) -->
+          <div class="jurusan-card glass-panel" data-major="akl" data-aos="fade-up" data-aos-delay="300">
+            <div class="jurusan-card-glow glow-gold"></div>
+            <div class="jurusan-card-header">
+              <div class="jurusan-icon-wrap icon-akl">
+                <img src="images/logo-akuntansi.jpg" alt="Logo Akuntansi SMK Bangun Nusa Bangsa" class="jurusan-logo-img">
+              </div>
+              <div class="jurusan-badge-code">AKL</div>
+            </div>
+            <div class="jurusan-card-body">
+              <span class="jurusan-dept"><i class="fa-solid fa-coins"></i> Bisnis, Keuangan & Fintech</span>
+              <h3 class="jurusan-name">Akuntansi & Keuangan Lembaga</h3>
+              <p class="jurusan-desc">
+                Program keahlian yang membekali siswa dengan kemampuan pengelolaan keuangan digital, pencatatan transaksi, pembukuan, administrasi perpajakan, audit perbankan, dan dasar-dasar fintech.
+              </p>
+
+              <!-- Competency Pills -->
+              <div class="jurusan-skills">
+                <span class="skill-pill"><i class="fa-solid fa-file-invoice-dollar"></i> Perpajakan e-Faktur</span>
+                <span class="skill-pill"><i class="fa-solid fa-chart-pie"></i> Accurate / MYOB</span>
+                <span class="skill-pill"><i class="fa-solid fa-table-cells"></i> Advanced Excel</span>
+                <span class="skill-pill"><i class="fa-solid fa-building-columns"></i> Mini Banking</span>
+              </div>
+
+              <!-- Career Prospects Preview -->
+              <div class="jurusan-careers">
+                <span class="career-label"><i class="fa-solid fa-briefcase"></i> Prospek Karir:</span>
+                <p>Junior Accountant, Tax Consultant Assistant, Bank Teller/Customer Service, Financial Analyst.</p>
+              </div>
+            </div>
+            <div class="jurusan-card-footer">
+              <button class="btn btn-outline-gold btn-block btn-open-major" data-major-id="akl">
+                <span>Pelajari Lebih Lanjut</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KEUNGGULAN SEKOLAH ================= -->
+    <section class="section section-keunggulan" id="keunggulan">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag"><i class="fa-solid fa-star"></i> MENGAPA MEMILIH KAMI</span>
+          <h2 class="section-title">8 Keunggulan Utama <br><span class="text-gradient">SMK Bangun Nusa Bangsa</span></h2>
+          <p class="section-desc">Fondasi kokoh yang memastikan setiap peserta didik siap bersaing di tingkat nasional maupun internasional.</p>
+        </div>
+
+        <div class="keunggulan-grid">
+          <!-- Card 1 -->
+          <div class="keunggulan-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+            <div class="k-num">01</div>
+            <div class="k-icon"><i class="fa-solid fa-industry"></i></div>
+            <h3 class="k-title">Pembelajaran Berbasis Praktik (TEFA)</h3>
+            <p class="k-desc">Kurikulum 70% praktik dengan model Teaching Factory standar pabrik dan perusahaan bonafide.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="keunggulan-card glass-panel" data-aos="fade-up" data-aos-delay="150">
+            <div class="k-num">02</div>
+            <div class="k-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <h3 class="k-title">Guru & Instruktur Praktisi Industri</h3>
+            <p class="k-desc">Dididik oleh guru bersertifikasi asesor BNSP dan dosen tamu praktisi dari industri ternama.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="keunggulan-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+            <div class="k-num">03</div>
+            <div class="k-icon"><i class="fa-solid fa-microchip"></i></div>
+            <h3 class="k-title">Lab & Fasilitas Berstandar Industri</h3>
+            <p class="k-desc">Laboratorium jaringan Cisco, bengkel berstandar dealer resmi, dan smart accounting suite.</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="keunggulan-card glass-panel" data-aos="fade-up" data-aos-delay="250">
+            <div class="k-num">04</div>
+            <div class="k-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3 class="k-title">Pengembangan Soft Skill & Karakter</h3>
+            <p class="k-desc">Pembinaan kepemimpinan, komunikasi profesional, etika kerja, dan adaptabilitas problem solving.</p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="keunggulan-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+            <div class="k-num">05</div>
+            <div class="k-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+            <h3 class="k-title">Penyaluran Kerja BKK Terpercaya</h3>
+            <p class="k-desc">Bursa Kerja Khusus (BKK) aktif bermitra dengan 50+ DUDI untuk rekrutmen langsung sebelum lulus.</p>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="keunggulan-card glass-panel" data-aos="fade-up" data-aos-delay="350">
+            <div class="k-num">06</div>
+            <div class="k-icon"><i class="fa-solid fa-shapes"></i></div>
+            <h3 class="k-title">Ekstrakurikuler Variatif & Dinamis</h3>
+            <p class="k-desc">Klub Robotika, Cyber Security, Futsal, Musik, Paskibra, PMR, Desain Grafis, dan Bahasa Asing.</p>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="keunggulan-card glass-panel" data-aos="fade-up" data-aos-delay="400">
+            <div class="k-num">07</div>
+            <div class="k-icon"><i class="fa-solid fa-wifi"></i></div>
+            <h3 class="k-title">Lingkungan Belajar Smart & Nyaman</h3>
+            <p class="k-desc">Ruang kelas ber-AC, proyektor interaktif, high-speed WiFi fiber optic, dan sistem e-learning terpadu.</p>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="keunggulan-card glass-panel" data-aos="fade-up" data-aos-delay="450">
+            <div class="k-num">08</div>
+            <div class="k-icon"><i class="fa-solid fa-rocket"></i></div>
+            <h3 class="k-title">Pengembangan Teknologi & Kreativitas</h3>
+            <p class="k-desc">Inkubasi ide startup, pameran karya cipta teknologi tahunan, dan riset proyek terapan siswa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATISTIK SEKOLAH ================= -->
+    <section class="section section-stats" id="statistik">
+      <div class="stats-glow-bg"></div>
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="stat-icon"><i class="fa-solid fa-user-graduate"></i></div>
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-target="500">0</span><span class="stat-plus">+</span>
+            </div>
+            <span class="stat-label">Siswa Aktif Berprestasi</span>
+          </div>
+
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="stat-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+            </div>
+            <span class="stat-label">Guru & Staff Bersertifikasi</span>
+          </div>
+
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+            <div class="stat-icon"><i class="fa-solid fa-book-bookmark"></i></div>
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-target="3">0</span><span class="stat-plus"></span>
+            </div>
+            <span class="stat-label">Program Keahlian Unggulan</span>
+          </div>
+
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="400">
+            <div class="stat-icon"><i class="fa-solid fa-trophy"></i></div>
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-target="25">0</span><span class="stat-plus">+</span>
+            </div>
+            <span class="stat-label">Penghargaan & Juara Lomba</span>
+          </div>
+
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="500">
+            <div class="stat-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-target="98">0</span><span class="stat-plus">%</span>
+            </div>
+            <span class="stat-label">Tingkat Serapan Kerja & Kuliah</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FASILITAS SEKOLAH ================= -->
+    <section class="section section-fasilitas" id="fasilitas">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag"><i class="fa-solid fa-building"></i> SARANA & PRASARANA</span>
+          <h2 class="section-title">Fasilitas Modern & Terpadu <br><span class="text-gradient">Standar Industri Masa Depan</span></h2>
+          <p class="section-desc">Mendukung eksplorasi potensi siswa dengan sarana teknologi dan ruang belajar komprehensif.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-controls text-center" data-aos="fade-up">
+          <button class="filter-btn active" data-filter="all">Semua Fasilitas</button>
+          <button class="filter-btn" data-filter="lab">Laboratorium</button>
+          <button class="filter-btn" data-filter="bengkel">Bengkel & Praktik</button>
+          <button class="filter-btn" data-filter="umum">Fasilitas Umum</button>
+        </div>
+
+        <div class="fasilitas-grid">
+
+          <!-- Fasilitas 1 -->
+          <div class="fasilitas-card glass-panel" data-category="lab" data-aos="fade-up" data-aos-delay="100">
+            <div class="fasilitas-img-wrap">
+              <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=700&auto=format&fit=crop" alt="Laboratorium Komputer & AI" class="fasilitas-img">
+              <div class="fasilitas-overlay">
+                <button class="btn-lightbox-trigger" data-img="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1200&auto=format&fit=crop" data-caption="Laboratorium Komputer & AI Center">
+                  <i class="fa-solid fa-expand"></i>
+                </button>
+              </div>
+              <span class="fasilitas-badge">Lab TKJ</span>
+            </div>
+            <div class="fasilitas-info">
+              <h3>Laboratorium Komputer & AI</h3>
+              <p>Dilengkapi 40 unit PC High-End Intel Core i7, GPU RTX, dan software development berlisensi resmi.</p>
+            </div>
+          </div>
+
+          <!-- Fasilitas 2 -->
+          <div class="fasilitas-card glass-panel" data-category="lab" data-aos="fade-up" data-aos-delay="150">
+            <div class="fasilitas-img-wrap">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=700&auto=format&fit=crop" alt="Laboratorium Jaringan & Server" class="fasilitas-img">
+              <div class="fasilitas-overlay">
+                <button class="btn-lightbox-trigger" data-img="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1200&auto=format&fit=crop" data-caption="Laboratorium Jaringan, Cisco & Mikrotik Server">
+                  <i class="fa-solid fa-expand"></i>
+                </button>
+              </div>
+              <span class="fasilitas-badge">Lab Jaringan</span>
+            </div>
+            <div class="fasilitas-info">
+              <h3>Lab Jaringan & Cisco Server</h3>
+              <p>Rack server enterprise, switch manage, fiber optic splicer, dan router Mikrotik untuk simulasi topologi nyata.</p>
+            </div>
+          </div>
+
+          <!-- Fasilitas 3 -->
+          <div class="fasilitas-card glass-panel" data-category="bengkel" data-aos="fade-up" data-aos-delay="200">
+            <div class="fasilitas-img-wrap">
+              <img src="https://images.unsplash.com/photo-1486006920555-c77dce18193b?q=80&w=700&auto=format&fit=crop" alt="Bengkel Otomotif Modern" class="fasilitas-img">
+              <div class="fasilitas-overlay">
+                <button class="btn-lightbox-trigger" data-img="https://images.unsplash.com/photo-1486006920555-c77dce18193b?q=80&w=1200&auto=format&fit=crop" data-caption="Bengkel Otomotif TKR Berstandar Industri">
+                  <i class="fa-solid fa-expand"></i>
+                </button>
+              </div>
+              <span class="fasilitas-badge">Bengkel TKR</span>
+            </div>
+            <div class="fasilitas-info">
+              <h3>Bengkel Otomotif & Car Lift</h3>
+              <p>Fasilitas 4-post car lift, scanner engine diagnosis OBD-II, wheel alignment, dan unit mobil praktik modern.</p>
+            </div>
+          </div>
+
+          <!-- Fasilitas 4 -->
+          <div class="fasilitas-card glass-panel" data-category="bengkel" data-aos="fade-up" data-aos-delay="250">
+            <div class="fasilitas-img-wrap">
+              <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=700&auto=format&fit=crop" alt="Ruang Praktik Akuntansi & Mini Bank" class="fasilitas-img">
+              <div class="fasilitas-overlay">
+                <button class="btn-lightbox-trigger" data-img="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=1200&auto=format&fit=crop" data-caption="Ruang Praktik Akuntansi & Mini Bank Digital">
+                  <i class="fa-solid fa-expand"></i>
+                </button>
+              </div>
+              <span class="fasilitas-badge">Lab Akuntansi</span>
+            </div>
+            <div class="fasilitas-info">
+              <h3>Ruang Praktik Akuntansi & Mini Bank</h3>
+              <p>Simulasi front-office perbankan, kasir POS, mesin hitung uang otomatis, dan software Accurate accounting.</p>
+            </div>
+          </div>
+
+          <!-- Fasilitas 5 -->
+          <div class="fasilitas-card glass-panel" data-category="umum" data-aos="fade-up" data-aos-delay="300">
+            <div class="fasilitas-img-wrap">
+              <img src="images/gedung-pusat-keunggulan.jpg" alt="Gedung Pusat Keunggulan Vokasi" class="fasilitas-img">
+              <div class="fasilitas-overlay">
+                <button class="btn-lightbox-trigger" data-img="images/gedung-pusat-keunggulan.jpg" data-caption="Gedung Kampus SMK Bangun Nusa Bangsa - Pusat Keunggulan Vokasi">
+                  <i class="fa-solid fa-expand"></i>
+                </button>
+              </div>
+              <span class="fasilitas-badge">Pusat Keunggulan</span>
+            </div>
+            <div class="fasilitas-info">
+              <h3>Gedung Pusat Keunggulan Vokasi</h3>
+              <p>Gedung kampus modern berlantai tiga dengan ruang belajar cerdas, laboratorium komputer, dan bengkel praktik.</p>
+            </div>
+          </div>
+
+          <!-- Fasilitas 6 -->
+          <div class="fasilitas-card glass-panel" data-category="umum" data-aos="fade-up" data-aos-delay="350">
+            <div class="fasilitas-img-wrap">
+              <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=700&auto=format&fit=crop" alt="Perpustakaan Digital" class="fasilitas-img">
+              <div class="fasilitas-overlay">
+                <button class="btn-lightbox-trigger" data-img="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1200&auto=format&fit=crop" data-caption="Smart Digital Library & Learning Hub">
+                  <i class="fa-solid fa-expand"></i>
+                </button>
+              </div>
+              <span class="fasilitas-badge">Perpustakaan</span>
+            </div>
+            <div class="fasilitas-info">
+              <h3>Smart Digital Library</h3>
+              <p>Ribuan koleksi e-book, jurnal kejuruan internasional, ruang baca ber-AC, dan area diskusi kolaboratif.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRESTASI & PENCAPAIAN ================= -->
+    <section class="section section-prestasi" id="prestasi">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag"><i class="fa-solid fa-trophy"></i> PENCAPAIAN SISWA</span>
+          <h2 class="section-title">Prestasi & Kejuaraan <br><span class="text-gradient">Bukti Nyata Kualitas Pendidikan</span></h2>
+          <p class="section-desc">Kiprah membanggakan siswa-siswi SMK Bangun Nusa Bangsa di kancah regional hingga nasional.</p>
+        </div>
+
+        <div class="prestasi-grid">
+
+          <!-- Prestasi 1 -->
+          <div class="prestasi-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+            <div class="prestasi-badge-medal gold">
+              <i class="fa-solid fa-medal"></i>
+              <span>JUARA 1</span>
+            </div>
+            <div class="prestasi-img-wrap">
+              <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=600&auto=format&fit=crop" alt="LKS IT Network System Administration">
+              <span class="prestasi-year">2025</span>
+            </div>
+            <div class="prestasi-content">
+              <span class="prestasi-cat"><i class="fa-solid fa-laptop-code"></i> Teknologi & Jaringan</span>
+              <h3 class="prestasi-title">Juara 1 Lomba Kompetensi Siswa (LKS) IT Network Systems Tingkat Provinsi</h3>
+              <p class="prestasi-desc">Diraih oleh Tim TKJ dalam konfigurasi Cloud Enterprise Network dan Cyber Security Defense.</p>
+              <div class="prestasi-student">
+                <i class="fa-solid fa-user-check text-cyan"></i>
+                <span>Muhammad Rizky & Tim (Kelas XII TKJ)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prestasi 2 -->
+          <div class="prestasi-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+            <div class="prestasi-badge-medal gold">
+              <i class="fa-solid fa-medal"></i>
+              <span>JUARA 1</span>
+            </div>
+            <div class="prestasi-img-wrap">
+              <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=600&auto=format&fit=crop" alt="Juara Otomotif Mekanik Muda">
+              <span class="prestasi-year">2025</span>
+            </div>
+            <div class="prestasi-content">
+              <span class="prestasi-cat"><i class="fa-solid fa-car"></i> Otomotif Modern</span>
+              <h3 class="prestasi-title">Juara 1 National Youth Automotive Mechanic Competition</h3>
+              <p class="prestasi-desc">Kecepatan dan presisi dalam trouble shooting sistem Electronic Fuel Injection (EFI) dan Engine Overhaul.</p>
+              <div class="prestasi-student">
+                <i class="fa-solid fa-user-check text-blue"></i>
+                <span>Bagus Arya Pratama (Kelas XII TKR)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prestasi 3 -->
+          <div class="prestasi-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+            <div class="prestasi-badge-medal silver">
+              <i class="fa-solid fa-medal"></i>
+              <span>JUARA 2</span>
+            </div>
+            <div class="prestasi-img-wrap">
+              <img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?q=80&w=600&auto=format&fit=crop" alt="Olimpiade Akuntansi Nasional">
+              <span class="prestasi-year">2025</span>
+            </div>
+            <div class="prestasi-content">
+              <span class="prestasi-cat"><i class="fa-solid fa-calculator"></i> Keuangan & Bisnis</span>
+              <h3 class="prestasi-title">Juara 2 Olimpiade Akuntansi & Perpajakan Nasional (OAN)</h3>
+              <p class="prestasi-desc">Penyusunan laporan keuangan konsolidasi komputer akuntansi dan analisis rasio audit keuangan publik.</p>
+              <div class="prestasi-student">
+                <i class="fa-solid fa-user-check text-gold"></i>
+                <span>Siti Nurhaliza (Kelas XI AKL)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prestasi 4 -->
+          <div class="prestasi-card glass-panel" data-aos="fade-up" data-aos-delay="400">
+            <div class="prestasi-badge-medal gold">
+              <i class="fa-solid fa-medal"></i>
+              <span>JUARA 1</span>
+            </div>
+            <div class="prestasi-img-wrap">
+              <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=600&auto=format&fit=crop" alt="Kontes Inovasi Robotika IoT">
+              <span class="prestasi-year">2026</span>
+            </div>
+            <div class="prestasi-content">
+              <span class="prestasi-cat"><i class="fa-solid fa-robot"></i> Inovasi Robotika</span>
+              <h3 class="prestasi-title">Juara 1 Inovasi IoT Smart Farming & Automation Nasional</h3>
+              <p class="prestasi-desc">Kolaborasi antar jurusan menciptakan sistem pemantauan lingkungan pertanian berbasis ESP32 dan Cloud AI.</p>
+              <div class="prestasi-student">
+                <i class="fa-solid fa-user-check text-cyan"></i>
+                <span>Tim Robotic Club BNB</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BERITA & INFORMASI TERBARU ================= -->
+    <section class="section section-berita" id="berita">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag"><i class="fa-solid fa-newspaper"></i> WARTA & ARTIKEL</span>
+          <h2 class="section-title">Berita & Informasi Terbaru <br><span class="text-gradient">SMK Bangun Nusa Bangsa</span></h2>
+          <p class="section-desc">Kabar terkini seputar kegiatan akademik, prestasi, kemitraan industri, dan informasi pendaftaran.</p>
+        </div>
+
+        <!-- News Category Filter -->
+        <div class="filter-controls text-center" data-aos="fade-up">
+          <button class="filter-btn-news active" data-news-cat="all">Semua Berita</button>
+          <button class="filter-btn-news" data-news-cat="akademik">Akademik & Vokasi</button>
+          <button class="filter-btn-news" data-news-cat="prestasi">Prestasi</button>
+          <button class="filter-btn-news" data-news-cat="ppdb">PPDB 2026</button>
+          <button class="filter-btn-news" data-news-cat="industri">Kemitraan Industri</button>
+        </div>
+
+        <div class="berita-grid">
+
+          <!-- Berita 1 -->
+          <article class="berita-card glass-panel" data-news-cat="ppdb" data-news-id="1" data-aos="fade-up" data-aos-delay="100">
+            <div class="berita-img-wrap">
+              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=700&auto=format&fit=crop" alt="PPDB SMK Bangun Nusa Bangsa" class="berita-img">
+              <span class="berita-tag tag-ppdb">PPDB 2026</span>
+            </div>
+            <div class="berita-body">
+              <div class="berita-meta">
+                <span><i class="fa-regular fa-calendar"></i> 18 Agustus 2026</span>
+                <span><i class="fa-regular fa-clock"></i> 3 Menit Baca</span>
+              </div>
+              <h3 class="berita-title">Pendaftaran Peserta Didik Baru (PPDB) TA 2026/2027 Gelombang 1 Resmi Dibuka</h3>
+              <p class="berita-excerpt">
+                SMK Bangun Nusa Bangsa resmi membuka seleksi penerimaan siswa baru dengan kuota beasiswa prestasi dan potongan biaya pendaftaran...
+              </p>
+              <button class="btn-read-news" data-news-id="1">
+                <span>Baca Selengkapnya</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Berita 2 -->
+          <article class="berita-card glass-panel" data-news-cat="industri" data-news-id="2" data-aos="fade-up" data-aos-delay="200">
+            <div class="berita-img-wrap">
+              <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?q=80&w=700&auto=format&fit=crop" alt="MoU dengan Industri Teknologi" class="berita-img">
+              <span class="berita-tag tag-industri">Kemitraan Industri</span>
+            </div>
+            <div class="berita-body">
+              <div class="berita-meta">
+                <span><i class="fa-regular fa-calendar"></i> 14 Agustus 2026</span>
+                <span><i class="fa-regular fa-clock"></i> 4 Menit Baca</span>
+              </div>
+              <h3 class="berita-title">Penandatanganan MoU Kelas Industri Bersama Perusahaan Cloud & Otomotif Global</h3>
+              <p class="berita-excerpt">
+                Langkah strategis memperkuat kurikulum Teaching Factory dan jaminan rekrutmen kerja bagi lulusan program keahlian TKJ dan TKR...
+              </p>
+              <button class="btn-read-news" data-news-id="2">
+                <span>Baca Selengkapnya</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Berita 3 -->
+          <article class="berita-card glass-panel" data-news-cat="prestasi" data-news-id="3" data-aos="fade-up" data-aos-delay="300">
+            <div class="berita-img-wrap">
+              <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=700&auto=format&fit=crop" alt="Juara Robotika Nasional" class="berita-img">
+              <span class="berita-tag tag-prestasi">Prestasi</span>
+            </div>
+            <div class="berita-body">
+              <div class="berita-meta">
+                <span><i class="fa-regular fa-calendar"></i> 05 Agustus 2026</span>
+                <span><i class="fa-regular fa-clock"></i> 5 Menit Baca</span>
+              </div>
+              <h3 class="berita-title">Tim Robotika SMK Bangun Nusa Bangsa Sabet Medali Emas di Ajang Inovasi Nasional</h3>
+              <p class="berita-excerpt">
+                Inovasi prototipe robot otomasi pertanian cerdas berhasil memikat dewan juri universitas dan praktisi industri mekatronika...
+              </p>
+              <button class="btn-read-news" data-news-id="3">
+                <span>Baca Selengkapnya</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALERI FOTO KEGIATAN ================= -->
+    <section class="section section-galeri" id="galeri">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag"><i class="fa-solid fa-images"></i> DOKUMENTASI VISUAL</span>
+          <h2 class="section-title">Galeri Aktivitas & Karya Siswa <br><span class="text-gradient">SMK Bangun Nusa Bangsa</span></h2>
+          <p class="section-desc">Momen-momen inspiratif dalam proses belajar, praktikum, ekstrakurikuler, dan pentas karya.</p>
+        </div>
+
+        <!-- Gallery Filters -->
+        <div class="filter-controls text-center" data-aos="fade-up">
+          <button class="filter-btn-gallery active" data-gallery-filter="all">Semua Foto</button>
+          <button class="filter-btn-gallery" data-gallery-filter="praktik">Praktik Siswa</button>
+          <button class="filter-btn-gallery" data-gallery-filter="ekskul">Ekstrakurikuler</button>
+          <button class="filter-btn-gallery" data-gallery-filter="event">Event & Upacara</button>
+          <button class="filter-btn-gallery" data-gallery-filter="lingkungan">Lingkungan Sekolah</button>
+        </div>
+
+        <div class="galeri-grid">
+
+          <!-- Foto 1 -->
+          <div class="galeri-item" data-category="lingkungan" data-aos="fade-up" data-aos-delay="100">
+            <div class="galeri-card">
+              <img src="images/gedung-pusat-keunggulan.jpg" alt="Gedung Kampus SMK Bangun Nusa Bangsa" class="galeri-img">
+              <div class="galeri-hover-info">
+                <span class="galeri-tag">Pusat Keunggulan</span>
+                <h4>Kampus Hijau & Gedung Pusat Keunggulan</h4>
+                <p>Suasana asri, ramah lingkungan, dan sarana serba digital.</p>
+                <button class="btn-galeri-zoom btn-lightbox-trigger" data-img="images/gedung-pusat-keunggulan.jpg" data-caption="Gedung Kampus SMK Bangun Nusa Bangsa - Pusat Keunggulan Vokasi">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> Lihat Foto
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 2 -->
+          <div class="galeri-item" data-category="praktik" data-aos="fade-up" data-aos-delay="150">
+            <div class="galeri-card">
+              <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=700&auto=format&fit=crop" alt="Praktikum Server & Jaringan" class="galeri-img">
+              <div class="galeri-hover-info">
+                <span class="galeri-tag">Praktik TKJ</span>
+                <h4>Konfigurasi Server & Fiber Optic Splicing</h4>
+                <p>Siswa menguji latency dan bandwidth jaringan enterprise.</p>
+                <button class="btn-galeri-zoom btn-lightbox-trigger" data-img="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=1200&auto=format&fit=crop" data-caption="Praktik Konfigurasi Server & Fiber Optic - Jurusan TKJ">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> Lihat Foto
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 3 -->
+          <div class="galeri-item" data-category="praktik" data-aos="fade-up" data-aos-delay="200">
+            <div class="galeri-card">
+              <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=700&auto=format&fit=crop" alt="Praktik Bengkel Otomotif" class="galeri-img">
+              <div class="galeri-hover-info">
+                <span class="galeri-tag">Praktik TKR</span>
+                <h4>Uji Emisi & Diagnosis Sistem EFI</h4>
+                <p>Simulasi perawatan berkala mobil modern di bengkel sekolah.</p>
+                <button class="btn-galeri-zoom btn-lightbox-trigger" data-img="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop" data-caption="Praktikum Uji Emisi & Diagnosis Sistem EFI - Jurusan TKR">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> Lihat Foto
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 4 -->
+          <div class="galeri-item" data-category="ekskul" data-aos="fade-up" data-aos-delay="250">
+            <div class="galeri-card">
+              <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=700&auto=format&fit=crop" alt="Kompetisi Robotika & AI" class="galeri-img">
+              <div class="galeri-hover-info">
+                <span class="galeri-tag">Ekstrakurikuler</span>
+                <h4>Klub Robotika & IoT BNB Tech</h4>
+                <p>Eksplorasi mikrokontroler dan otomatisasi kecerdasan buatan.</p>
+                <button class="btn-galeri-zoom btn-lightbox-trigger" data-img="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1200&auto=format&fit=crop" data-caption="Klub Robotika & IoT BNB Tech - Ekstrakurikuler">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> Lihat Foto
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 5 -->
+          <div class="galeri-item" data-category="event" data-aos="fade-up" data-aos-delay="300">
+            <div class="galeri-card">
+              <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=700&auto=format&fit=crop" alt="Job Fair & Expo Vokasi" class="galeri-img">
+              <div class="galeri-hover-info">
+                <span class="galeri-tag">Event Sekolah</span>
+                <h4>BNB Career Expo & Job Fair 2026</h4>
+                <p>Temu langsung siswa kelas XII dengan puluhan HRD perusahaan mitra.</p>
+                <button class="btn-galeri-zoom btn-lightbox-trigger" data-img="https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=1200&auto=format&fit=crop" data-caption="BNB Career Expo & Job Fair 2026 - Rekrutmen Lulusan">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> Lihat Foto
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 6 -->
+          <div class="galeri-item" data-category="praktik" data-aos="fade-up" data-aos-delay="350">
+            <div class="galeri-card">
+              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=700&auto=format&fit=crop" alt="Praktik Akuntansi Digital" class="galeri-img">
+              <div class="galeri-hover-info">
+                <span class="galeri-tag">Praktik AKL</span>
+                <h4>Simulasi Audit & Perpajakan Digital</h4>
+                <p>Penyusunan laporan keuangan dengan software enterprise.</p>
+                <button class="btn-galeri-zoom btn-lightbox-trigger" data-img="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop" data-caption="Simulasi Audit & Perpajakan Digital - Jurusan Akuntansi">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i> Lihat Foto
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PPDB CALL TO ACTION ================= -->
+    <section class="section section-ppdb-cta" id="ppdb">
+      <div class="ppdb-grid-pattern"></div>
+      <div class="container">
+        <div class="ppdb-banner glass-panel" data-aos="zoom-in">
+          <div class="ppdb-banner-content">
+            <div class="ppdb-badge">
+              <span class="pulse-dot"></span> PENDAFTARAN ONLINE TA 2026/2027
+            </div>
+            <h2 class="ppdb-title">Siap Menjadi Bagian dari <br><span class="text-gradient">SMK Bangun Nusa Bangsa?</span></h2>
+            <p class="ppdb-subtitle">
+              Bangun keterampilanmu, kembangkan potensimu, raih sertifikasi kompetensi standar industri, dan persiapkan masa depan gemilang bersama kami.
+            </p>
+
+            <!-- 4 Step Roadmap -->
+            <div class="ppdb-steps-row">
+              <div class="ppdb-step-item">
+                <div class="step-circle">1</div>
+                <h5>Isi Formulir</h5>
+                <p>Online / Cepat</p>
+              </div>
+              <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+              <div class="ppdb-step-item">
+                <div class="step-circle">2</div>
+                <h5>Verifikasi Berkas</h5>
+                <p>Rapor & KK</p>
+              </div>
+              <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+              <div class="ppdb-step-item">
+                <div class="step-circle">3</div>
+                <h5>Tes Minat Bakat</h5>
+                <p>CBT & Wawancara</p>
+              </div>
+              <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+              <div class="ppdb-step-item">
+                <div class="step-circle">4</div>
+                <h5>Daftar Ulang</h5>
+                <p>Resmi Jadi Siswa</p>
+              </div>
+            </div>
+
+            <div class="ppdb-actions">
+              <button class="btn btn-primary btn-xl btn-glow btn-open-ppdb">
+                <i class="fa-solid fa-user-plus"></i>
+                <span>Daftar PPDB Sekarang</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+              <a href="https://wa.me/6281234567890?text=Halo%20Admin%20SMK%20Bangun%20Nusa%20Bangsa,%20saya%20ingin%20bertanya%20seputar%20PPDB%202026" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-xl btn-wa">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Konsultasi via WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ SECTION ================= -->
+    <section class="section section-faq">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag"><i class="fa-solid fa-circle-question"></i> PUSAT INFORMASI</span>
+          <h2 class="section-title">Pertanyaan yang Sering Diajukan <br><span class="text-gradient">Seputar SMK Bangun Nusa Bangsa</span></h2>
+          <p class="section-desc">Jawaban ringkas dan transparan untuk memudahkan calon siswa dan orang tua.</p>
+        </div>
+
+        <div class="faq-accordion-wrap max-w-800" data-aos="fade-up">
+
+          <!-- FAQ 1 -->
+          <div class="faq-item glass-panel">
+            <button class="faq-question" aria-expanded="false">
+              <span><i class="fa-solid fa-question text-cyan"></i> Apa saja program keahlian yang dibuka di SMK Bangun Nusa Bangsa?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Terdapat 3 program keahlian unggulan berakreditasi A: <strong>Teknik Komputer dan Jaringan (TKJ)</strong>, <strong>Teknik Kendaraan Ringan (TKR)</strong>, dan <strong>Akuntansi & Keuangan Lembaga (AKL)</strong>.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item glass-panel">
+            <button class="faq-question" aria-expanded="false">
+              <span><i class="fa-solid fa-question text-cyan"></i> Apakah ada program beasiswa bagi calon siswa baru berprestasi?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Ya, kami menyediakan Beasiswa Prestasi Akademik (Peringkat 1-3 SMP/MTs), Beasiswa Prestasi Non-Akademik (Juara O2SN/FLS2N/Kejuaraan Olahraga & Seni minimal tingkat Kabupaten), serta Beasiswa Tahfidz Quran hingga bebas biaya pendidikan.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item glass-panel">
+            <button class="faq-question" aria-expanded="false">
+              <span><i class="fa-solid fa-question text-cyan"></i> Bagaimana penyaluran kerja setelah siswa lulus?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </button>
+            <div class="faq-answer">
+              <p>SMK Bangun Nusa Bangsa memiliki unit Bursa Kerja Khusus (BKK) resmi yang bekerjasama dengan lebih dari 50 perusahaan ternama. Rekrutmen industri bahkan telah dimulai sejak semester akhir sebelum kelulusan.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item glass-panel">
+            <button class="faq-question" aria-expanded="false">
+              <span><i class="fa-solid fa-question text-cyan"></i> Apakah lulusan SMK bisa melanjutkan ke Perguruan Tinggi Negeri (PTN)?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Sangat bisa! Lulusan kami dibekali bimbingan intensif SNBP/SNBT serta sertifikasi keahlian yang menambah poin portofolio untuk masuk ke politeknik dan universitas negeri maupun swasta terkemuka.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION KONTAK & PETA ================= -->
+    <section class="section section-kontak" id="kontak">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag"><i class="fa-solid fa-headset"></i> LAYANAN INFORMASI</span>
+          <h2 class="section-title">Hubungi Kami <br><span class="text-gradient">SMK Bangun Nusa Bangsa</span></h2>
+          <p class="section-desc">Pintu komunikasi kami selalu terbuka untuk pertanyaan, konsultasi, dan kunjungan kampus.</p>
+        </div>
+
+        <div class="kontak-grid">
+
+          <!-- Info & Map Column -->
+          <div class="kontak-info-column" data-aos="fade-right">
+            <!-- Contact Cards -->
+            <div class="contact-card glass-panel">
+              <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="c-detail">
+                <h4>Alamat Kampus</h4>
+                <p>Jl. Bangun Nusa Raya No. 88, Cibinong / Kawasan Pendidikan Vokasi Terpadu, Jawa Barat 16911</p>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="c-icon"><i class="fa-solid fa-phone-volume"></i></div>
+              <div class="c-detail">
+                <h4>Telepon & Call Center</h4>
+                <p>(021) 8889-9900 | Hot Line: 0812-3456-7890</p>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="c-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+              <div class="c-detail">
+                <h4>Email Resmi</h4>
+                <p>info@smkbangunnusabangsa.sch.id<br>ppdb@smkbangunnusabangsa.sch.id</p>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="c-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="c-detail">
+                <h4>Jam Operasional Sekretariat</h4>
+                <p>Senin - Jumat: 07.00 - 16.00 WIB<br>Sabtu (Pelayanan PPDB): 08.00 - 13.00 WIB</p>
+              </div>
+            </div>
+
+            <!-- Map Embed Panel -->
+            <div class="map-panel glass-panel">
+              <div class="map-header">
+                <i class="fa-solid fa-map-location-dot text-cyan"></i>
+                <span>Lokasi Kampus SMK Bangun Nusa Bangsa</span>
+              </div>
+              <div class="map-iframe-wrap">
+                <iframe 
+                  title="Peta Lokasi SMK Bangun Nusa Bangsa"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126822.11846430347!2d106.844124!3d-6.479728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c1e800000001%3A0x1234567890!2sCibinong%2C%20Bogor!5e0!3m2!1sid!2sid!4v1650000000000!5m2!1sid!2sid" 
+                  width="100%" 
+                  height="220" 
+                  style="border:0; filter: invert(90%) hue-rotate(180deg) brightness(85%) contrast(120%);" 
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="kontak-form-column" data-aos="fade-left">
+            <div class="form-card glass-panel">
+              <div class="form-header">
+                <h3 class="form-title"><i class="fa-solid fa-paper-plane text-cyan"></i> Kirim Pesan & Pertanyaan</h3>
+                <p>Tinggalkan pesan, tim staf kami akan membalas ke email atau WhatsApp Anda dalam 1x24 jam.</p>
+              </div>
+
+              <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-group">
+                  <label for="contactName"><i class="fa-solid fa-user"></i> Nama Lengkap *</label>
+                  <input type="text" id="contactName" name="name" class="form-control" placeholder="Contoh: Budi Santoso" required>
+                  <span class="form-error-msg" id="nameError">Nama lengkap wajib diisi.</span>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-half">
+                    <label for="contactEmail"><i class="fa-solid fa-envelope"></i> Alamat Email *</label>
+                    <input type="email" id="contactEmail" name="email" class="form-control" placeholder="nama@email.com" required>
+                    <span class="form-error-msg" id="emailError">Format email tidak valid.</span>
+                  </div>
+                  <div class="form-group col-half">
+                    <label for="contactPhone"><i class="fa-solid fa-phone"></i> Nomor WhatsApp / HP *</label>
+                    <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="08xxxxxxxxxx" required>
+                    <span class="form-error-msg" id="phoneError">Nomor HP wajib diisi.</span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactSubject"><i class="fa-solid fa-tag"></i> Topik / Keperluan</label>
+                  <select id="contactSubject" name="subject" class="form-control">
+                    <option value="ppdb">Pertanyaan PPDB 2026</option>
+                    <option value="jurusan">Informasi Program Keahlian</option>
+                    <option value="biaya">Biaya & Beasiswa</option>
+                    <option value="kemitraan">Kemitraan Industri / Magang</option>
+                    <option value="lainnya">Lain-lain</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactMessage"><i class="fa-solid fa-message"></i> Pesan Anda *</label>
+                  <textarea id="contactMessage" name="message" class="form-control" rows="4" placeholder="Tuliskan pertanyaan atau pesan Anda secara lengkap di sini..." required></textarea>
+                  <span class="form-error-msg" id="msgError">Pesan wajib diisi (minimal 10 karakter).</span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block btn-glow" id="contactSubmitBtn">
+                  <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Kirim Pesan Sekarang</span>
+                  <span class="spinner-border" style="display:none;"></span>
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container footer-container">
+      <div class="footer-grid">
+
+        <!-- Column 1: Brand Info -->
+        <div class="footer-col footer-col-brand">
+          <a href="#beranda" class="footer-logo">
+            <div class="logo-symbol">
+              <img src="images/logo-smk-bnb.jpg" alt="Logo SMK Bangun Nusa Bangsa" class="logo-img">
+            </div>
+            <div class="logo-text">
+              <span class="logo-title">SMK BANGUN NUSA BANGSA</span>
+              <span class="logo-tagline">Center of Vocational Excellence</span>
+            </div>
+          </a>
+          <p class="footer-desc">
+            Sekolah Menengah Kejuruan modern Pusat Keunggulan berstandar industri dengan fokus pembentukan kompetensi teknis kelas dunia, kepemimpinan karakter, dan kesiapan karir global.
+          </p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram SMK BNB"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube SMK BNB"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="TikTok SMK BNB"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook SMK BNB"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn SMK BNB"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-title">Navigasi Utama</h4>
+          <ul class="footer-links">
+            <li><a href="#beranda"><i class="fa-solid fa-chevron-right"></i> Beranda</a></li>
+            <li><a href="#profil"><i class="fa-solid fa-chevron-right"></i> Profil Sekolah</a></li>
+            <li><a href="#jurusan"><i class="fa-solid fa-chevron-right"></i> Program Keahlian</a></li>
+            <li><a href="#keunggulan"><i class="fa-solid fa-chevron-right"></i> Keunggulan</a></li>
+            <li><a href="#fasilitas"><i class="fa-solid fa-chevron-right"></i> Fasilitas Kampus</a></li>
+            <li><a href="#prestasi"><i class="fa-solid fa-chevron-right"></i> Prestasi Siswa</a></li>
+            <li><a href="#berita"><i class="fa-solid fa-chevron-right"></i> Berita & Artikel</a></li>
+            <li><a href="#galeri"><i class="fa-solid fa-chevron-right"></i> Galeri Foto</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Majors -->
+        <div class="footer-col">
+          <h4 class="footer-title">Program Keahlian</h4>
+          <ul class="footer-links">
+            <li><a href="#jurusan" class="btn-open-major" data-major-id="tkj"><i class="fa-solid fa-chevron-right"></i> Teknik Komputer & Jaringan (TKJ)</a></li>
+            <li><a href="#jurusan" class="btn-open-major" data-major-id="tkr"><i class="fa-solid fa-chevron-right"></i> Teknik Kendaraan Ringan (TKR)</a></li>
+            <li><a href="#jurusan" class="btn-open-major" data-major-id="akl"><i class="fa-solid fa-chevron-right"></i> Akuntansi Keuangan Lembaga (AKL)</a></li>
+            <li><a href="#ppdb" class="text-cyan"><i class="fa-solid fa-chevron-right"></i> Alur Pendaftaran PPDB</a></li>
+            <li><a href="#statistik"><i class="fa-solid fa-chevron-right"></i> Data Serapan Lulusan</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Newsletter & Contact -->
+        <div class="footer-col">
+          <h4 class="footer-title">Buletin Sekolah</h4>
+          <p class="footer-newsletter-text">Dapatkan info beasiswa, workshop, dan agenda terbaru langsung ke email Anda.</p>
+          <form id="newsletterForm" class="newsletter-form">
+            <div class="newsletter-input-wrap">
+              <input type="email" placeholder="Alamat email Anda..." class="newsletter-input" required>
+              <button type="submit" class="newsletter-btn" aria-label="Langganan Buletin">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+          </form>
+          <div class="footer-akreditasi-badge">
+            <i class="fa-solid fa-award text-gold"></i>
+            <div>
+              <strong>TERAKREDITASI "A" (UNGGUL)</strong>
+              <span>BAN-S/M No. 439/BAN-SM/SK/2024</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; 2026 <strong>SMK BANGUN NUSA BANGSA</strong>. All Rights Reserved. Designed for Future Vocational Excellence.
+        </p>
+        <div class="footer-legal-links">
+          <a href="404.html">Kebijakan Privasi</a>
+          <span>&bull;</span>
+          <a href="404.html">Syarat & Ketentuan</a>
+          <span>&bull;</span>
+          <a href="404.html">Peta Situs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BACK TO TOP BUTTON ================= -->
+  <button class="back-to-top" id="backToTop" title="Kembali ke Atas" aria-label="Kembali ke Atas">
+    <i class="fa-solid fa-arrow-up"></i>
+    <svg class="progress-ring" width="48" height="48">
+      <circle class="progress-ring-circle" stroke="#00f2fe" stroke-width="3" fill="transparent" r="21" cx="24" cy="24"/>
+    </svg>
+  </button>
+
+  <!-- ================= MODALS & POPUPS ================= -->
+
+  <!-- 1. MODAL PPDB ONLINE FORM -->
+  <div class="modal" id="ppdbModal" aria-hidden="true" role="dialog" aria-labelledby="ppdbModalTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content glass-panel">
+        <div class="modal-header">
+          <div class="modal-title-wrap">
+            <span class="modal-tag"><i class="fa-solid fa-rocket text-cyan"></i> FORMULIR PENDAFTARAN</span>
+            <h3 class="modal-title" id="ppdbModalTitle">PPDB Online TA 2026/2027</h3>
+          </div>
+          <button class="modal-close-btn" data-close-modal aria-label="Tutup Modal"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+          <div class="ppdb-form-guide">
+            <i class="fa-solid fa-circle-info text-cyan"></i>
+            <span>Silakan isi formulir di bawah ini dengan data asli dan valid untuk registrasi akun calon siswa baru.</span>
+          </div>
+
+          <form id="ppdbRegistrationForm" class="ppdb-form">
+            <!-- Data Pribadi -->
+            <h4 class="form-section-title"><i class="fa-solid fa-user-tag"></i> 1. Data Pribadi Calon Siswa</h4>
+            <div class="form-row">
+              <div class="form-group col-half">
+                <label for="ppdbFullName">Nama Lengkap Siswa *</label>
+                <input type="text" id="ppdbFullName" class="form-control" placeholder="Sesuai Akta Kelahiran / Ijazah SMP" required>
+              </div>
+              <div class="form-group col-half">
+                <label for="ppdbNisn">NISN (Nomor Induk Siswa Nasional) *</label>
+                <input type="text" id="ppdbNisn" class="form-control" placeholder="10 Digit Angka" maxlength="10" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group col-half">
+                <label for="ppdbGender">Jenis Kelamin *</label>
+                <select id="ppdbGender" class="form-control" required>
+                  <option value="">Pilih Jenis Kelamin</option>
+                  <option value="Laki-laki">Laki-laki</option>
+                  <option value="Perempuan">Perempuan</option>
+                </select>
+              </div>
+              <div class="form-group col-half">
+                <label for="ppdbOriginSchool">Asal Sekolah (SMP / MTs) *</label>
+                <input type="text" id="ppdbOriginSchool" class="form-control" placeholder="Contoh: SMP Negeri 1 Cibinong" required>
+              </div>
+            </div>
+
+            <!-- Pilihan Jurusan -->
+            <h4 class="form-section-title"><i class="fa-solid fa-graduation-cap"></i> 2. Pilihan Program Keahlian</h4>
+            <div class="form-row">
+              <div class="form-group col-half">
+                <label for="ppdbMajorChoice1">Pilihan Jurusan Utama (Prioritas 1) *</label>
+                <select id="ppdbMajorChoice1" class="form-control" required>
+                  <option value="">Pilih Program Keahlian</option>
+                  <option value="TKJ">Teknik Komputer dan Jaringan (TKJ)</option>
+                  <option value="TKR">Teknik Kendaraan Ringan (TKR)</option>
+                  <option value="AKL">Akuntansi & Keuangan Lembaga (AKL)</option>
+                </select>
+              </div>
+              <div class="form-group col-half">
+                <label for="ppdbMajorChoice2">Pilihan Jurusan Cadangan (Prioritas 2)</label>
+                <select id="ppdbMajorChoice2" class="form-control">
+                  <option value="">Pilih Jurusan Cadangan (Opsional)</option>
+                  <option value="TKJ">Teknik Komputer dan Jaringan (TKJ)</option>
+                  <option value="TKR">Teknik Kendaraan Ringan (TKR)</option>
+                  <option value="AKL">Akuntansi & Keuangan Lembaga (AKL)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Data Kontak Wali -->
+            <h4 class="form-section-title"><i class="fa-solid fa-address-book"></i> 3. Kontak & Orang Tua / Wali</h4>
+            <div class="form-row">
+              <div class="form-group col-half">
+                <label for="ppdbParentName">Nama Orang Tua / Wali *</label>
+                <input type="text" id="ppdbParentName" class="form-control" placeholder="Nama Ayah / Ibu / Wali" required>
+              </div>
+              <div class="form-group col-half">
+                <label for="ppdbParentPhone">Nomor WhatsApp Aktif *</label>
+                <input type="tel" id="ppdbParentPhone" class="form-control" placeholder="08xxxxxxxxxx" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="ppdbAddress">Alamat Lengkap Domisili *</label>
+              <textarea id="ppdbAddress" class="form-control" rows="2" placeholder="Nama Jalan, RT/RW, Kelurahan, Kecamatan, Kota/Kabupaten" required></textarea>
+            </div>
+
+            <div class="modal-footer-actions">
+              <button type="button" class="btn btn-outline" data-close-modal>Batal</button>
+              <button type="submit" class="btn btn-primary btn-glow" id="btnSubmitPpdb">
+                <i class="fa-solid fa-paper-plane"></i> Kirim & Dapatkan Nomor Registrasi
+              </button>
+            </div>
+          </form>
+
+          <!-- PPDB Success State View -->
+          <div id="ppdbSuccessBox" class="ppdb-success-box" style="display:none;">
+            <div class="success-icon-wrap">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3>Pendaftaran Berhasil Terkirim!</h3>
+            <p>Selamat, data calon peserta didik baru telah berhasil didaftarkan ke sistem PPDB SMK Bangun Nusa Bangsa.</p>
+            <div class="ppdb-ticket-card">
+              <div class="ticket-header">
+                <span>BUKTI REGISTRASI SEMENTARA</span>
+                <span class="ticket-status">VERIFIKASI AKTIF</span>
+              </div>
+              <div class="ticket-body">
+                <div class="ticket-row"><span>Nomor Registrasi:</span><strong id="resPpdbId" class="text-cyan">BNB-2026-0000</strong></div>
+                <div class="ticket-row"><span>Nama Calon Siswa:</span><strong id="resPpdbName">-</strong></div>
+                <div class="ticket-row"><span>Pilihan Jurusan:</span><strong id="resPpdbMajor">-</strong></div>
+                <div class="ticket-row"><span>Waktu Pendaftaran:</span><strong id="resPpdbTime">-</strong></div>
+              </div>
+            </div>
+            <p class="text-muted small">Silakan simpan nomor registrasi di atas. Tim panitia PPDB akan menghubungi nomor WhatsApp terdaftar untuk petunjuk tes minat bakat.</p>
+            <div class="ticket-actions">
+              <button class="btn btn-outline" onclick="window.print()"><i class="fa-solid fa-print"></i> Cetak Bukti</button>
+              <button class="btn btn-primary" data-close-modal><i class="fa-solid fa-check"></i> Selesai & Tutup</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. MODAL DETAIL JURUSAN -->
+  <div class="modal" id="majorDetailModal" aria-hidden="true" role="dialog" aria-labelledby="majorModalTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content glass-panel">
+        <div class="modal-header">
+          <div class="modal-title-wrap">
+            <span class="modal-tag" id="majorModalTag">PROGRAM KEAHLIAN</span>
+            <h3 class="modal-title" id="majorModalTitle">Detail Jurusan</h3>
+          </div>
+          <button class="modal-close-btn" data-close-modal aria-label="Tutup Modal"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body" id="majorModalBody">
+          <!-- Dynamic Major Content Injected via JS -->
+        </div>
+        <div class="modal-footer-actions">
+          <button class="btn btn-outline" data-close-modal>Tutup</button>
+          <button class="btn btn-primary btn-glow btn-open-ppdb">
+            <i class="fa-solid fa-user-plus"></i> Daftar di Jurusan Ini
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. MODAL PROFIL LENGKAP SEKOLAH -->
+  <div class="modal" id="profilModal" aria-hidden="true" role="dialog" aria-labelledby="profilModalTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content glass-panel">
+        <div class="modal-header">
+          <div class="modal-title-wrap">
+            <span class="modal-tag"><i class="fa-solid fa-school text-cyan"></i> DOKUMEN PROFIL</span>
+            <h3 class="modal-title" id="profilModalTitle">Profil Lengkap SMK Bangun Nusa Bangsa</h3>
+          </div>
+          <button class="modal-close-btn" data-close-modal aria-label="Tutup Modal"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+          <div class="profil-modal-content">
+            <div class="major-hero-preview">
+              <img src="images/gedung-pusat-keunggulan.jpg" alt="Kampus SMK Bangun Nusa Bangsa">
+            </div>
+            <h4><i class="fa-solid fa-landmark text-cyan"></i> Sejarah Singkat</h4>
+            <p>
+              SMK Bangun Nusa Bangsa didirikan dengan komitmen menjawab tantangan pesatnya revolusi industri dan kebutuhan tenaga vokasi ahli. Berawal dari 2 laboratorium komputer, kini berkembang menjadi institusi vokasi Pusat Keunggulan dengan fasilitas Teaching Factory berstandar internasional dan telah meluluskan lebih dari ribuan alumni berkompeten yang tersebar di berbagai industri terkemuka.
+            </p>
+
+            <h4><i class="fa-solid fa-sitemap text-cyan"></i> Struktur Organisasi Sekolah</h4>
+            <div class="org-structure-grid">
+              <div class="org-item"><strong>Kepala Sekolah:</strong> Drs. H. Hendra Kusuma, M.T.</div>
+              <div class="org-item"><strong>Wakasek Kurikulum:</strong> Ahmad Fauzi, M.Pd.</div>
+              <div class="org-item"><strong>Wakasek Kesiswaan:</strong> Rina Kartika, S.Pd.</div>
+              <div class="org-item"><strong>Wakasek Hubinmas & BKK:</strong> Ir. Bambang Sujatmiko</div>
+              <div class="org-item"><strong>Kepala Program TKJ:</strong> Dimas Wahyudi, S.Kom., CCNA</div>
+              <div class="org-item"><strong>Kepala Program TKR:</strong> Hendro Wibowo, S.T.</div>
+              <div class="org-item"><strong>Kepala Program AKL:</strong> Ratna Dewi, S.E., M.Ak.</div>
+            </div>
+
+            <h4><i class="fa-solid fa-handshake-simple text-cyan"></i> Kerjasama Mitra Industri (DUDI)</h4>
+            <p>
+              Kami bermitra strategis dengan PT Telkom Indonesia, Cisco Networking Academy, Astra Honda Motor, Toyota Training Center, Bank Syariah Indonesia, Kantor Akuntan Publik (KAP), dan puluhan mitra industri lainnya.
+            </p>
+          </div>
+        </div>
+        <div class="modal-footer-actions">
+          <button class="btn btn-primary" data-close-modal>Tutup Informasi</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. MODAL BACA BERITA LENGKAP -->
+  <div class="modal" id="newsReaderModal" aria-hidden="true" role="dialog" aria-labelledby="newsModalTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content glass-panel">
+        <div class="modal-header">
+          <div class="modal-title-wrap">
+            <span class="modal-tag" id="newsModalTag">KABAR SEKOLAH</span>
+            <h3 class="modal-title" id="newsModalTitle">Judul Berita</h3>
+          </div>
+          <button class="modal-close-btn" data-close-modal aria-label="Tutup Modal"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body" id="newsModalBody">
+          <!-- Dynamic News Article Injected via JS -->
+        </div>
+        <div class="modal-footer-actions">
+          <button class="btn btn-primary" data-close-modal>Tutup Artikel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. LIGHTBOX MODAL FOTO FULLSCREEN -->
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-label="Preview Foto">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Tutup Lightbox"><i class="fa-solid fa-xmark"></i></button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Foto Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+      <div class="lightbox-img-wrapper">
+        <img src="" alt="Pratinjau Foto" id="lightboxImg" class="lightbox-img">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Foto Selanjutnya"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <!-- 6. MODAL SEARCH QUICK ACCESS -->
+  <div class="modal" id="searchModal" aria-hidden="true" role="dialog" aria-labelledby="searchModalTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-content glass-panel">
+        <div class="modal-header">
+          <h3 class="modal-title" id="searchModalTitle"><i class="fa-solid fa-magnifying-glass text-cyan"></i> Pencarian Cepat</h3>
+          <button class="modal-close-btn" data-close-modal aria-label="Tutup Modal"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+          <div class="search-input-wrap">
+            <input type="text" id="quickSearchInput" class="form-control" placeholder="Cari: TKJ, TKR, Akuntansi, PPDB, Beasiswa, Fasilitas...">
+          </div>
+          <div class="search-results-list" id="searchResultsList">
+            <div class="search-hint">Ketik kata kunci untuk mencari halaman dan topik...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST NOTIFICATION CONTAINER ================= -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
