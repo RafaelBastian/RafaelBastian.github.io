@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>RAFAEL | Cyber Technology Profile & Portfolio</title>
+  <meta name="description" content="Personal cyber portfolio of Rafael — Cyber Enthusiast, Network Specialist, and Technology Explorer. Discover projects, technical skills, server labs, and cyber telemetry.">
+  <meta name="keywords" content="Rafael, Cyber Enthusiast, Network Specialist, Technology Explorer, Linux, Cybersecurity, Server, Portfolio">
+  <meta name="author" content="Rafael">
+  <meta name="theme-color" content="#050811">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RAFAEL | Cyber Technology Profile">
+  <meta property="og:description" content="Cyber Enthusiast • Network Specialist • Technology Explorer. Explore futuristic projects, server labs, and network infrastructure.">
+  <meta property="og:image" content="assets/profile.jpg">
+
+  <!-- Favicon SVG Data URI -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50,5 95,27 95,73 50,95 5,73 5,27' fill='%23050811' stroke='%2300f0ff' stroke-width='6'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='42' fill='%2300f0ff'>R</text></svg>">
+
+  <!-- Google Fonts: Orbitron (Headings/Cyber), Rajdhani (HUD/Tech), Space Grotesk (Body), JetBrains Mono (Terminal) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@400;600;700;800;900&family=Rajdhani:wght@500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Canvas for Interactive Digital Matrix & Constellation -->
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+  <!-- Digital Grid Overlay & Scanline Effects -->
+  <div class="cyber-grid-overlay" aria-hidden="true"></div>
+  <div class="scanlines-overlay" aria-hidden="true"></div>
+
+  <!-- Custom Cyberpunk Dual-Ring Cursor (Desktop only) -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-container" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </div>
+
+  <!-- ==================== PRELOADER SCREEN ==================== -->
+  <div id="preloader" class="preloader-overlay">
+    <div class="preloader-terminal">
+      <div class="preloader-header">
+        <div class="terminal-dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="terminal-title">RAFAEL_BOOT_PROTOCOL_v2.6.exe</div>
+      </div>
+      <div class="preloader-content">
+        <div class="cyber-glitch-icon">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <h2 class="preloader-heading" data-text="INITIALIZING RAFAEL SYSTEM...">INITIALIZING RAFAEL SYSTEM...</h2>
+        <div class="boot-logs" id="boot-logs">
+          <p class="log-line">[SYS_INIT] Loading cryptographic security modules... <span class="text-cyan">DONE</span></p>
+          <p class="log-line">[NET_ENG] Initializing packet telemetry and neural links... <span class="text-cyan">READY</span></p>
+          <p class="log-line">[CORE_V2] Mounting holographic HUD interface... <span class="text-purple">100%</span></p>
+          <p class="log-line">[AUTH] Verifying bio-signature for USER: RAFAEL... <span class="text-green">ACCESS GRANTED</span></p>
+        </div>
+        <div class="progress-bar-wrapper">
+          <div class="progress-bar-fill" id="preloader-bar"></div>
+        </div>
+        <div class="progress-status-text">
+          <span id="preloader-text">[████████████████████] 100%</span>
+          <span id="preloader-percent">100%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="cyber-navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand" id="nav-brand-logo">
+        <div class="brand-hexagon">
+          <span>R</span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">RAFAEL</span>
+          <span class="brand-status"><span class="status-pulse"></span>SYS.ONLINE</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active"><span class="nav-num">01.</span> HOME</a></li>
+          <li><a href="#about" class="nav-link"><span class="nav-num">02.</span> ABOUT</a></li>
+          <li><a href="#skills" class="nav-link"><span class="nav-num">03.</span> SKILLS</a></li>
+          <li><a href="#terminal-section" class="nav-link"><span class="nav-num">04.</span> TERMINAL</a></li>
+          <li><a href="#projects" class="nav-link"><span class="nav-num">05.</span> PROJECTS</a></li>
+          <li><a href="#journey" class="nav-link"><span class="nav-num">06.</span> JOURNEY</a></li>
+          <li><a href="#monitor" class="nav-link"><span class="nav-num">07.</span> MONITOR</a></li>
+          <li><a href="#contact" class="nav-link"><span class="nav-num">08.</span> CONTACT</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Controls: Audio Synth Toggle, Particle Toggle, Mobile Hamburger -->
+      <div class="nav-actions">
+        <button class="cyber-btn-icon" id="audio-toggle-btn" title="Toggle Futuristic Audio FX" aria-label="Toggle Sound Effects">
+          <i class="fa-solid fa-volume-high" id="audio-icon"></i>
+          <span class="icon-label">SFX: ON</span>
+        </button>
+
+        <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Mobile Navigation" aria-expanded="false">
+          <span class="bar bar-1"></span>
+          <span class="bar bar-2"></span>
+          <span class="bar bar-3"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="mobile-drawer-header">
+        <div class="drawer-sys-tag">HUD NAVIGATION // RAFAEL-OS</div>
+        <div class="drawer-time" id="drawer-clock">00:00:00</div>
+      </div>
+      <ul class="mobile-links">
+        <li><a href="#hero" class="mobile-nav-link"><i class="fa-solid fa-house-chimney"></i><span>HOME</span><small>01</small></a></li>
+        <li><a href="#about" class="mobile-nav-link"><i class="fa-solid fa-user-astronaut"></i><span>ABOUT</span><small>02</small></a></li>
+        <li><a href="#skills" class="mobile-nav-link"><i class="fa-solid fa-microchip"></i><span>SKILLS</span><small>03</small></a></li>
+        <li><a href="#terminal-section" class="mobile-nav-link"><i class="fa-solid fa-terminal"></i><span>TERMINAL</span><small>04</small></a></li>
+        <li><a href="#projects" class="mobile-nav-link"><i class="fa-solid fa-folder-tree"></i><span>PROJECTS</span><small>05</small></a></li>
+        <li><a href="#journey" class="mobile-nav-link"><i class="fa-solid fa-timeline"></i><span>JOURNEY</span><small>06</small></a></li>
+        <li><a href="#monitor" class="mobile-nav-link"><i class="fa-solid fa-chart-line"></i><span>MONITOR</span><small>07</small></a></li>
+        <li><a href="#contact" class="mobile-nav-link"><i class="fa-solid fa-satellite-dish"></i><span>CONTACT</span><small>08</small></a></li>
+      </ul>
+      <div class="drawer-footer">
+        <div class="drawer-badge"><span class="badge-dot"></span> ENCRYPTED SESSION</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero-section">
+      <div class="section-container hero-container">
+        
+        <!-- Left Hero Column -->
+        <div class="hero-content">
+          <!-- System Online Badge -->
+          <div class="cyber-badge-wrapper reveal-fade">
+            <div class="cyber-badge">
+              <span class="badge-ping"></span>
+              <span class="badge-indicator"></span>
+              <span class="badge-text">SYSTEM ONLINE // NODE: ID-01 // LATENCY: 12ms</span>
+            </div>
+          </div>
+
+          <!-- Greeting Subheading -->
+          <h3 class="hero-subgreeting reveal-fade">
+            <span class="code-bracket">&lt;</span>HELLO, I'M <span class="highlight-cyan">RAFAEL</span><span class="code-bracket">&gt;</span>
+          </h3>
+
+          <!-- Primary Glitch Heading: RAFAEL -->
+          <div class="hero-title-wrapper reveal-fade">
+            <h1 class="hero-main-name glitch" data-text="RAFAEL" id="hero-glitch-title">
+              RAFAEL
+            </h1>
+            <h2 class="hero-subtitle">CYBER TECHNOLOGY ENTHUSIAST</h2>
+          </div>
+
+          <!-- Dynamic Typing Role -->
+          <div class="hero-typing-box reveal-fade">
+            <span class="typing-prefix"><i class="fa-solid fa-chevron-right text-cyan"></i> FOCUS:</span>
+            <span class="typing-text" id="hero-typing"></span>
+            <span class="typing-cursor">_</span>
+          </div>
+
+          <!-- Short Indonesian Description -->
+          <p class="hero-description reveal-fade">
+            Saya <strong>Rafael</strong>, seorang pelajar dan technology enthusiast yang memiliki ketertarikan mendalam pada dunia 
+            <span class="text-cyan">infrastruktur jaringan</span>, <span class="text-blue">manajemen server</span>, 
+            <span class="text-purple">sistem Linux & cybersecurity</span>, serta eksplorasi inovasi teknologi digital modern.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="hero-cta-group reveal-fade">
+            <a href="#about" class="cyber-btn primary-cyber-btn" id="btn-explore">
+              <span class="btn-corner top-left"></span>
+              <span class="btn-corner bottom-right"></span>
+              <i class="fa-solid fa-compass"></i>
+              <span>EXPLORE PROFILE</span>
+            </a>
+            <a href="#contact" class="cyber-btn secondary-cyber-btn" id="btn-contact-hero">
+              <span class="btn-corner top-left"></span>
+              <span class="btn-corner bottom-right"></span>
+              <i class="fa-solid fa-satellite-dish"></i>
+              <span>CONTACT ME</span>
+            </a>
+          </div>
+
+          <!-- Quick Cyber Telemetry Specs -->
+          <div class="hero-specs-row reveal-fade">
+            <div class="spec-item">
+              <span class="spec-label">SECURITY LEVEL</span>
+              <span class="spec-value text-green"><i class="fa-solid fa-shield-check"></i> ACTIVE</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">LOCATION</span>
+              <span class="spec-value text-cyan"><i class="fa-solid fa-location-crosshairs"></i> INDONESIA</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">STATUS</span>
+              <span class="spec-value text-purple"><i class="fa-solid fa-bolt"></i> EXPLORING TECH</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Column: Futuristic Holographic Profile Showcase -->
+        <div class="hero-visual reveal-fade">
+          <div class="hologram-stage" id="hologram-stage">
+            
+            <!-- Hologram Rotating HUD SVG Rings -->
+            <div class="holo-ring outer-ring" aria-hidden="true">
+              <svg viewBox="0 0 500 500" class="ring-svg">
+                <circle cx="250" cy="250" r="230" stroke="rgba(0, 240, 255, 0.25)" stroke-width="1.5" stroke-dasharray="12 18" fill="none"/>
+                <circle cx="250" cy="250" r="215" stroke="rgba(168, 85, 247, 0.3)" stroke-width="1" stroke-dasharray="60 30" fill="none"/>
+              </svg>
+            </div>
+
+            <div class="holo-ring middle-ring" aria-hidden="true">
+              <svg viewBox="0 0 500 500" class="ring-svg reverse-spin">
+                <circle cx="250" cy="250" r="195" stroke="rgba(0, 240, 255, 0.4)" stroke-width="2" stroke-dasharray="100 20 40 20" fill="none"/>
+                <circle cx="250" cy="250" r="180" stroke="rgba(0, 112, 243, 0.35)" stroke-width="1" stroke-dasharray="4 8" fill="none"/>
+              </svg>
+            </div>
+
+            <div class="holo-ring inner-ring" aria-hidden="true">
+              <svg viewBox="0 0 500 500" class="ring-svg">
+                <circle cx="250" cy="250" r="160" stroke="rgba(0, 240, 255, 0.6)" stroke-width="2" stroke-dasharray="15 5 45 10" fill="none"/>
+              </svg>
+            </div>
+
+            <!-- Profile Frame with Rafael's Photo -->
+            <div class="profile-card-core" id="profile-card">
+              <div class="profile-glow-halo"></div>
+              
+              <div class="profile-image-wrapper">
+                <img src="assets/profile.jpg" alt="Foto Profil Rafael - Cyber Enthusiast" class="profile-img" id="rafael-photo" loading="eager">
+                
+                <!-- HUD Scanline & Hologram Glass Overlays -->
+                <div class="img-scanline"></div>
+                <div class="img-hud-grid"></div>
+                <div class="img-lens-flare"></div>
+
+                <!-- Corner Target Brackets -->
+                <div class="hud-target top-left"></div>
+                <div class="hud-target top-right"></div>
+                <div class="hud-target bottom-left"></div>
+                <div class="hud-target bottom-right"></div>
+              </div>
+
+              <!-- HUD Floating Status Tags -->
+              <div class="hud-chip chip-user">
+                <i class="fa-solid fa-fingerprint text-cyan"></i>
+                <span>USER: <strong>RAFAEL</strong></span>
+              </div>
+
+              <div class="hud-chip chip-status">
+                <span class="chip-dot-green"></span>
+                <span>STATUS: <strong>ONLINE</strong></span>
+              </div>
+
+              <div class="hud-chip chip-access">
+                <i class="fa-solid fa-lock-open text-purple"></i>
+                <span>ACCESS: <strong>VERIFIED</strong></span>
+              </div>
+
+              <div class="hud-chip chip-coords">
+                <i class="fa-solid fa-network-wired text-blue"></i>
+                <span>IP: <strong>192.168.1.1</strong></span>
+              </div>
+            </div>
+
+            <!-- Ambient Tech Ticks & Data Streams -->
+            <div class="hologram-footer-data">
+              <span class="tech-tag">BIO_METRIC: OK</span>
+              <span class="tech-tag">HOLO_HUD: ACTIVE</span>
+              <span class="tech-tag">FREQ: 5.4 GHz</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Hero Bottom Scroll Indicator -->
+      <a href="#about" class="scroll-down-btn" aria-label="Scroll to About Section">
+        <span class="mouse-icon">
+          <span class="mouse-wheel"></span>
+        </span>
+        <span class="scroll-text">SCROLL DOWN</span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="about-section section-padding">
+      <div class="section-container">
+        
+        <!-- Section Header -->
+        <div class="section-title-box reveal-fade">
+          <div class="section-tag">
+            <i class="fa-solid fa-terminal"></i>
+            <span>SYSTEM_INFO // 01</span>
+          </div>
+          <h2 class="section-heading">WHO IS <span class="gradient-text">RAFAEL?</span></h2>
+          <div class="section-line"><span class="line-dot"></span></div>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Left: Narrative & Mission Card -->
+          <div class="about-story-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="card-header-bar">
+              <div class="card-badge"><i class="fa-solid fa-id-card-clip"></i> PROFILE DOSSIER</div>
+              <div class="card-sys-id">UID: RF-8820</div>
+            </div>
+            
+            <div class="story-content">
+              <h3 class="story-title">Membangun Masa Depan Melalui Teknologi & Eksplorasi</h3>
+              <p class="story-paragraph">
+                <strong>Rafael</strong> adalah seorang pelajar yang memiliki ketertarikan besar terhadap teknologi, 
+                khususnya jaringan komputer, server, sistem Linux, cybersecurity, dan eksplorasi teknologi modern.
+              </p>
+              <p class="story-paragraph">
+                Dengan antusiasme belajar yang tinggi, Rafael terus mengeksplorasi bagaimana infrastruktur digital bekerja, 
+                mengonfigurasi lingkungan server mandiri, menganalisis alur lalu lintas data, serta mendalami dasar-dasar 
+                keamanan siber untuk menciptakan ekosistem teknologi yang stabil, efisien, dan aman.
+              </p>
+              
+              <div class="interest-chips">
+                <span class="interest-tag"><i class="fa-solid fa-network-wired"></i> Computer Networking</span>
+                <span class="interest-tag"><i class="fa-brands fa-linux"></i> Linux Architecture</span>
+                <span class="interest-tag"><i class="fa-solid fa-server"></i> Server Administration</span>
+                <span class="interest-tag"><i class="fa-solid fa-shield-halved"></i> Ethical Cybersecurity</span>
+                <span class="interest-tag"><i class="fa-solid fa-code"></i> Modern Web Development</span>
+                <span class="interest-tag"><i class="fa-solid fa-microchip"></i> Hardware & IoT</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Core 4 Pillars with Radar Stats -->
+          <div class="about-pillars-grid">
+            
+            <div class="pillar-card cyber-glass-card reveal-fade" data-tilt>
+              <div class="pillar-icon text-cyan">
+                <i class="fa-solid fa-network-wired"></i>
+              </div>
+              <div class="pillar-info">
+                <h4>NETWORK</h4>
+                <p>Pemahaman topologi, routing, switching, VLAN, dan protokol komunikasi data.</p>
+              </div>
+              <div class="pillar-corner"></div>
+            </div>
+
+            <div class="pillar-card cyber-glass-card reveal-fade" data-tilt>
+              <div class="pillar-icon text-blue">
+                <i class="fa-solid fa-server"></i>
+              </div>
+              <div class="pillar-info">
+                <h4>SERVER</h4>
+                <p>Manajemen Linux server, virtualisasi, reverse proxy, dan hosting layanan mandiri.</p>
+              </div>
+              <div class="pillar-corner"></div>
+            </div>
+
+            <div class="pillar-card cyber-glass-card reveal-fade" data-tilt>
+              <div class="pillar-icon text-purple">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <div class="pillar-info">
+                <h4>CYBERSECURITY</h4>
+                <p>Eksplorasi etis pengujian keamanan sistem, firewall rules, dan proteksi integritas data.</p>
+              </div>
+              <div class="pillar-corner"></div>
+            </div>
+
+            <div class="pillar-card cyber-glass-card reveal-fade" data-tilt>
+              <div class="pillar-icon text-green">
+                <i class="fa-solid fa-microchip"></i>
+              </div>
+              <div class="pillar-info">
+                <h4>TECHNOLOGY</h4>
+                <p>Eksplorasi berkelanjutan terhadap ekosistem software, automation, dan arsitektur web.</p>
+              </div>
+              <div class="pillar-corner"></div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Animated Statistics Cards -->
+        <div class="stats-grid">
+          
+          <div class="stat-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="stat-icon"><i class="fa-solid fa-clock-rotate-left text-cyan"></i></div>
+            <div class="stat-number-wrapper">
+              <span class="stat-number counter" data-target="1">0</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-label">Years Exploring</div>
+            <div class="stat-sub">Perjalanan belajar teknologi</div>
+          </div>
+
+          <div class="stat-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="stat-icon"><i class="fa-solid fa-folder-tree text-blue"></i></div>
+            <div class="stat-number-wrapper">
+              <span class="stat-number counter" data-target="10">0</span>
+              <span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-label">Projects & Labs</div>
+            <div class="stat-sub">Eksperimen terstruktur</div>
+          </div>
+
+          <div class="stat-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="stat-icon"><i class="fa-solid fa-bolt text-purple"></i></div>
+            <div class="stat-number-wrapper">
+              <span class="stat-number">24/7</span>
+            </div>
+            <div class="stat-label">Learning & Growth</div>
+            <div class="stat-sub">Dedikasi eksplorasi tiada henti</div>
+          </div>
+
+          <div class="stat-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="stat-icon"><i class="fa-solid fa-infinity text-green"></i></div>
+            <div class="stat-number-wrapper">
+              <span class="stat-symbol">∞</span>
+            </div>
+            <div class="stat-label">Curiosity</div>
+            <div class="stat-sub">Rasa ingin tahu tak terbatas</div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="section-container">
+        
+        <!-- Section Header -->
+        <div class="section-title-box reveal-fade">
+          <div class="section-tag">
+            <i class="fa-solid fa-microchip"></i>
+            <span>CAPABILITIES // 02</span>
+          </div>
+          <h2 class="section-heading">TECHNICAL <span class="gradient-text">SKILLS</span></h2>
+          <div class="section-line"><span class="line-dot"></span></div>
+          <p class="section-subtitle">Kompetensi teknis dan keahlian praktis yang terus dikembangkan secara konsisten.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="skills-filter-wrapper reveal-fade">
+          <button class="filter-btn active" data-filter="all">ALL SKILLS</button>
+          <button class="filter-btn" data-filter="network">NETWORK & SERVER</button>
+          <button class="filter-btn" data-filter="system">SYSTEM & CYBER</button>
+          <button class="filter-btn" data-filter="dev">DEV & TOOLS</button>
+        </div>
+
+        <!-- Skills Grid with Animated Progress Bars -->
+        <div class="skills-grid" id="skills-container">
+          
+          <!-- Computer Networking -->
+          <div class="skill-card cyber-glass-card reveal-fade" data-category="network" data-tilt>
+            <div class="skill-top">
+              <div class="skill-icon-box text-cyan">
+                <i class="fa-solid fa-network-wired"></i>
+              </div>
+              <div class="skill-details">
+                <h4 class="skill-name">Computer Networking</h4>
+                <span class="skill-category-tag">INFRASTRUCTURE</span>
+              </div>
+              <div class="skill-percent" data-skill="88">88%</div>
+            </div>
+            <p class="skill-desc">Konfigurasi subnetting, routing, VLAN, DNS, DHCP, dan analisis paket data.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill cyan-glow" style="--target-width: 88%;"></div>
+            </div>
+          </div>
+
+          <!-- Server Management -->
+          <div class="skill-card cyber-glass-card reveal-fade" data-category="network" data-tilt>
+            <div class="skill-top">
+              <div class="skill-icon-box text-blue">
+                <i class="fa-solid fa-server"></i>
+              </div>
+              <div class="skill-details">
+                <h4 class="skill-name">Server Management</h4>
+                <span class="skill-category-tag">SYSTEMS</span>
+              </div>
+              <div class="skill-percent" data-skill="82">82%</div>
+            </div>
+            <p class="skill-desc">Setup Apache/Nginx, virtualisasi, container deployment, dan manajemen service.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill blue-glow" style="--target-width: 82%;"></div>
+            </div>
+          </div>
+
+          <!-- Linux Administration -->
+          <div class="skill-card cyber-glass-card reveal-fade" data-category="system" data-tilt>
+            <div class="skill-top">
+              <div class="skill-icon-box text-yellow">
+                <i class="fa-brands fa-linux"></i>
+              </div>
+              <div class="skill-details">
+                <h4 class="skill-name">Linux OS & CLI</h4>
+                <span class="skill-category-tag">OPERATING SYSTEM</span>
+              </div>
+              <div class="skill-percent" data-skill="85">85%</div>
+            </div>
+            <p class="skill-desc">Penguasaan terminal Debian/Ubuntu/Arch, bash scripting, permission, dan cron.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill yellow-glow" style="--target-width: 85%;"></div>
+            </div>
+          </div>
+
+          <!-- HTML & CSS -->
+          <div class="skill-card cyber-glass-card reveal-fade" data-category="dev" data-tilt>
+            <div class="skill-top">
+              <div class="skill-icon-box text-orange">
+                <i class="fa-brands fa-html5"></i>
+              </div>
+              <div class="skill-details">
+                <h4 class="skill-name">HTML5 & CSS3</h4>
+                <span class="skill-category-tag">FRONTEND</span>
+              </div>
+              <div class="skill-percent" data-skill="90">90%</div>
+            </div>
+            <p class="skill-desc">Desain responsif modern, Flexbox/Grid, animasi keyframe, dan UI cyberpunk kustom.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill orange-glow" style="--target-width: 90%;"></div>
+            </div>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="skill-card cyber-glass-card reveal-fade" data-category="dev" data-tilt>
+            <div class="skill-top">
+              <div class="skill-icon-box text-yellow">
+                <i class="fa-brands fa-js"></i>
+              </div>
+              <div class="skill-details">
+                <h4 class="skill-name">JavaScript Vanilla</h4>
+                <span class="skill-category-tag">PROGRAMMING</span>
+              </div>
+              <div class="skill-percent" data-skill="80">80%</div>
+            </div>
+            <p class="skill-desc">DOM manipulation, event handling, Web Audio API, Canvas 2D, dan async fetch.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill yellow-glow" style="--target-width: 80%;"></div>
+            </div>
+          </div>
+
+          <!-- Cybersecurity -->
+          <div class="skill-card cyber-glass-card reveal-fade" data-category="system" data-tilt>
+            <div class="skill-top">
+              <div class="skill-icon-box text-purple">
+                <i class="fa-solid fa-shield-virus"></i>
+              </div>
+              <div class="skill-details">
+                <h4 class="skill-name">Cybersecurity</h4>
+                <span class="skill-category-tag">SECURITY LAB</span>
+              </div>
+              <div class="skill-percent" data-skill="78">78%</div>
+            </div>
+            <p class="skill-desc">Pemahaman scanning port Nmap, enkripsi SSL/TLS, proteksi brute-force, dan audit etis.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill purple-glow" style="--target-width: 78%;"></div>
+            </div>
+          </div>
+
+          <!-- Troubleshooting -->
+          <div class="skill-card cyber-glass-card reveal-fade" data-category="system" data-tilt>
+            <div class="skill-top">
+              <div class="skill-icon-box text-green">
+                <i class="fa-solid fa-wrench"></i>
+              </div>
+              <div class="skill-details">
+                <h4 class="skill-name">Troubleshooting</h4>
+                <span class="skill-category-tag">DIAGNOSTICS</span>
+              </div>
+              <div class="skill-percent" data-skill="86">86%</div>
+            </div>
+            <p class="skill-desc">Analisis log sistem, isolasi bottleneck jaringan, dan perbaikan crash service.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill green-glow" style="--target-width: 86%;"></div>
+            </div>
+          </div>
+
+          <!-- System Administration -->
+          <div class="skill-card cyber-glass-card reveal-fade" data-category="network" data-tilt>
+            <div class="skill-top">
+              <div class="skill-icon-box text-cyan">
+                <i class="fa-solid fa-sliders"></i>
+              </div>
+              <div class="skill-details">
+                <h4 class="skill-name">System Administration</h4>
+                <span class="skill-category-tag">OPERATIONS</span>
+              </div>
+              <div class="skill-percent" data-skill="80">80%</div>
+            </div>
+            <p class="skill-desc">Manajemen user role, automasi backup terjadwal, dan pemantauan resource hardware.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar-fill cyan-glow" style="--target-width: 80%;"></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== HACKER TERMINAL SECTION ==================== -->
+    <section id="terminal-section" class="terminal-section section-padding">
+      <div class="section-container">
+        
+        <!-- Section Header -->
+        <div class="section-title-box reveal-fade">
+          <div class="section-tag">
+            <i class="fa-solid fa-square-terminal"></i>
+            <span>CLI_SHELL // 03</span>
+          </div>
+          <h2 class="section-heading">INTERACTIVE <span class="gradient-text">TERMINAL</span></h2>
+          <div class="section-line"><span class="line-dot"></span></div>
+          <p class="section-subtitle">Ketik perintah atau biarkan sistem mendemokan simulasi konsol hacker interaktif.</p>
+        </div>
+
+        <!-- Terminal Card Frame -->
+        <div class="cyber-terminal-card reveal-fade">
+          
+          <!-- Terminal Header Bar -->
+          <div class="terminal-card-header">
+            <div class="terminal-buttons">
+              <span class="btn-term btn-close" title="Close"></span>
+              <span class="btn-term btn-min" title="Minimize"></span>
+              <span class="btn-term btn-max" title="Maximize"></span>
+            </div>
+            <div class="terminal-title-center">
+              <i class="fa-solid fa-terminal"></i> rafael@cyber-space: ~ (zsh / bash)
+            </div>
+            <div class="terminal-actions">
+              <button class="term-action-btn" id="term-demo-btn" title="Run Automated Demo">
+                <i class="fa-solid fa-play"></i> AUTO-DEMO
+              </button>
+              <button class="term-action-btn" id="term-clear-btn" title="Clear Screen">
+                <i class="fa-solid fa-eraser"></i> CLEAR
+              </button>
+            </div>
+          </div>
+
+          <!-- Terminal Screen Body -->
+          <div class="terminal-screen" id="terminal-screen">
+            <div class="term-welcome-msg">
+              <p class="term-cyan">===============================================================</p>
+              <p class="term-cyan">⚡ RAFAEL SECURE CYBER TERMINAL INTERFACE [v2.6.4-LTS]</p>
+              <p class="term-cyan">⚡ Type <span class="term-yellow">'help'</span> to see available commands or <span class="term-yellow">'matrix'</span> for rain mode.</p>
+              <p class="term-cyan">===============================================================</p>
+            </div>
+
+            <!-- Terminal Dynamic Output Lines -->
+            <div id="term-history" class="term-history">
+              <!-- Default automated conversation demo -->
+              <div class="term-entry">
+                <p class="term-prompt"><span class="term-user">rafael@cyber-space</span>:<span class="term-path">~</span>$ <span class="term-cmd">whoami</span></p>
+                <div class="term-output">
+                  <p class="term-green">Rafael — Cyber Enthusiast & Network Explorer</p>
+                  <p class="term-dim">Specialization: Networking • Linux Servers • Cybersecurity • Web Technology</p>
+                </div>
+              </div>
+
+              <div class="term-entry">
+                <p class="term-prompt"><span class="term-user">rafael@cyber-space</span>:<span class="term-path">~</span>$ <span class="term-cmd">skills</span></p>
+                <div class="term-output">
+                  <p class="term-cyan">[+] Networking: Computer Networking, Subnetting, VLAN, Routing</p>
+                  <p class="term-cyan">[+] Server: Linux Debian/Ubuntu, Web Server, Virtualization</p>
+                  <p class="term-cyan">[+] Cyber Security: Ethical Testing, Firewall, Diagnostics</p>
+                  <p class="term-cyan">[+] Web: Modern HTML5, CSS3, JavaScript Vanilla</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Active Input Line -->
+            <div class="term-input-line">
+              <span class="term-prompt"><span class="term-user">rafael@cyber-space</span>:<span class="term-path">~</span>$ </span>
+              <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="type 'help'...">
+            </div>
+
+          </div>
+
+          <!-- Terminal Status Bar -->
+          <div class="terminal-status-bar">
+            <span class="status-item"><i class="fa-solid fa-circle text-green"></i> TTY: /dev/pts/0</span>
+            <span class="status-item"><i class="fa-solid fa-code-branch text-purple"></i> BRANCH: main</span>
+            <span class="status-item"><i class="fa-solid fa-lock text-cyan"></i> PROTOCOL: SSH-ED25519</span>
+            <span class="status-item term-time-display" id="term-clock">00:00:00 UTC</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="section-container">
+        
+        <!-- Section Header -->
+        <div class="section-title-box reveal-fade">
+          <div class="section-tag">
+            <i class="fa-solid fa-folder-open"></i>
+            <span>PORTFOLIO // 04</span>
+          </div>
+          <h2 class="section-heading">FEATURED <span class="gradient-text">PROJECTS</span></h2>
+          <div class="section-line"><span class="line-dot"></span></div>
+          <p class="section-subtitle">Eksplorasi, simulasi infrastruktur, dan lingkungan laboratorium teknologi.</p>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- Project 1: Network Infrastructure -->
+          <div class="project-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="project-visual-box">
+              <div class="project-grid-art">
+                <i class="fa-solid fa-diagram-project art-icon text-cyan"></i>
+                <div class="art-glow cyan"></div>
+                <div class="art-badge">SIMULATION LAB</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-num">PROJECT_01</div>
+              <h3 class="project-title">Network Infrastructure Lab</h3>
+              <p class="project-desc">
+                Eksplorasi dan simulasi arsitektur jaringan komputer meliputi topologi multi-switch, VLAN segmentasi, 
+                inter-VLAN routing, subnetting efisien, dan penerapan firewall ACL.
+              </p>
+              <div class="project-tags">
+                <span class="p-tag">Cisco Packet Tracer</span>
+                <span class="p-tag">VLAN</span>
+                <span class="p-tag">Routing & Switching</span>
+                <span class="p-tag">TCP/IP</span>
+              </div>
+              <div class="project-actions">
+                <button class="cyber-btn-sm open-project-modal" data-project="0">
+                  <i class="fa-solid fa-expand"></i> VIEW PROJECT
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Server Laboratory -->
+          <div class="project-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="project-visual-box">
+              <div class="project-grid-art">
+                <i class="fa-solid fa-server art-icon text-blue"></i>
+                <div class="art-glow blue"></div>
+                <div class="art-badge">HOMELAB & OS</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-num">PROJECT_02</div>
+              <h3 class="project-title">Server Laboratory & Homelab</h3>
+              <p class="project-desc">
+                Eksperimen server mandiri dan sistem operasi Linux untuk pembelajaran hosting aplikasi, reverse proxy 
+                Nginx, automasi pencadangan data, dan konfigurasi environment terisolasi.
+              </p>
+              <div class="project-tags">
+                <span class="p-tag">Linux Debian</span>
+                <span class="p-tag">Nginx / Apache</span>
+                <span class="p-tag">Virtualization</span>
+                <span class="p-tag">SSH & SSL</span>
+              </div>
+              <div class="project-actions">
+                <button class="cyber-btn-sm open-project-modal" data-project="1">
+                  <i class="fa-solid fa-expand"></i> VIEW PROJECT
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Cyber Security Lab -->
+          <div class="project-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="project-visual-box">
+              <div class="project-grid-art">
+                <i class="fa-solid fa-shield-virus art-icon text-purple"></i>
+                <div class="art-glow purple"></div>
+                <div class="art-badge">ETHICAL DEFENSE</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-num">PROJECT_03</div>
+              <h3 class="project-title">Cyber Security Lab</h3>
+              <p class="project-desc">
+                Pembelajaran keamanan sistem dan pengujian keamanan secara etis di lingkungan lab terkendali, meliputi 
+                analisis celah port, hardening konfigurasi OS, dan monitoring log serangan brute-force.
+              </p>
+              <div class="project-tags">
+                <span class="p-tag">Ethical Hacking</span>
+                <span class="p-tag">Nmap</span>
+                <span class="p-tag">Security Hardening</span>
+                <span class="p-tag">Firewall Rules</span>
+              </div>
+              <div class="project-actions">
+                <button class="cyber-btn-sm open-project-modal" data-project="2">
+                  <i class="fa-solid fa-expand"></i> VIEW PROJECT
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Web Cyber Interface & Matrix Engine -->
+          <div class="project-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="project-visual-box">
+              <div class="project-grid-art">
+                <i class="fa-solid fa-code-merge art-icon text-green"></i>
+                <div class="art-glow green"></div>
+                <div class="art-badge">FRONTEND HUD</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-num">PROJECT_04</div>
+              <h3 class="project-title">Interactive Cyber Portfolio Matrix</h3>
+              <p class="project-desc">
+                Antarmuka web bertema futuristic cyberpunk dengan integrasi synthesizer audio Web Audio API, Canvas 
+                partikel dinamis, emulator terminal interaktif, dan telemetri sistem real-time.
+              </p>
+              <div class="project-tags">
+                <span class="p-tag">Vanilla JS</span>
+                <span class="p-tag">CSS Keyframes</span>
+                <span class="p-tag">Canvas 2D</span>
+                <span class="p-tag">Web Audio API</span>
+              </div>
+              <div class="project-actions">
+                <button class="cyber-btn-sm open-project-modal" data-project="3">
+                  <i class="fa-solid fa-expand"></i> VIEW PROJECT
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== JOURNEY / EXPERIENCE SECTION ==================== -->
+    <section id="journey" class="journey-section section-padding">
+      <div class="section-container">
+        
+        <!-- Section Header -->
+        <div class="section-title-box reveal-fade">
+          <div class="section-tag">
+            <i class="fa-solid fa-timeline"></i>
+            <span>CHRONOLOGY // 05</span>
+          </div>
+          <h2 class="section-heading">MY <span class="gradient-text">JOURNEY</span></h2>
+          <div class="section-line"><span class="line-dot"></span></div>
+          <p class="section-subtitle">Jejak langkah dan evolusi pembelajaran dalam bidang teknologi & eksplorasi siber.</p>
+        </div>
+
+        <!-- Futuristic Vertical Timeline -->
+        <div class="cyber-timeline">
+          <div class="timeline-central-line"></div>
+
+          <!-- Step 1 -->
+          <div class="timeline-item left reveal-fade">
+            <div class="timeline-dot text-cyan"><i class="fa-solid fa-lightbulb"></i></div>
+            <div class="timeline-card cyber-glass-card" data-tilt>
+              <div class="timeline-meta">
+                <span class="timeline-phase">PHASE 01</span>
+                <span class="timeline-badge">DISCOVERY</span>
+              </div>
+              <h3 class="timeline-title">Exploring Technology & Hardware Basics</h3>
+              <p class="timeline-desc">
+                Awal mula ketertarikan pada arsitektur komputer, komponen perangkat keras, cara kerja sistem operasi, 
+                dan rasa penasaran mendalam mengenai bagaimana data bergerak di seluruh dunia.
+              </p>
+              <div class="timeline-tags">
+                <span>Computer Basics</span>
+                <span>Hardware Diagnostics</span>
+                <span>Curiosity</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="timeline-item right reveal-fade">
+            <div class="timeline-dot text-blue"><i class="fa-solid fa-network-wired"></i></div>
+            <div class="timeline-card cyber-glass-card" data-tilt>
+              <div class="timeline-meta">
+                <span class="timeline-phase">PHASE 02</span>
+                <span class="timeline-badge">NETWORKING</span>
+              </div>
+              <h3 class="timeline-title">Learning Computer Networking</h3>
+              <p class="timeline-desc">
+                Mendalami model TCP/IP & OSI Layer, konfigurasi router & switch, desain subnetting IPv4, dan simulasi 
+                jaringan lokal untuk membangun komunikasi antar perangkat yang efisien.
+              </p>
+              <div class="timeline-tags">
+                <span>TCP/IP Model</span>
+                <span>Subnetting</span>
+                <span>Switching & Routing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="timeline-item left reveal-fade">
+            <div class="timeline-dot text-yellow"><i class="fa-brands fa-linux"></i></div>
+            <div class="timeline-card cyber-glass-card" data-tilt>
+              <div class="timeline-meta">
+                <span class="timeline-phase">PHASE 03</span>
+                <span class="timeline-badge">SYSTEMS</span>
+              </div>
+              <h3 class="timeline-title">Exploring Linux & Server Ecosystems</h3>
+              <p class="timeline-desc">
+                Beralih ke lingkungan berbasis terminal Linux. Mempelajari administrasi user, permission, cron jobs, 
+                konfigurasi web server Apache/Nginx, serta implementasi homelab virtualisasi.
+              </p>
+              <div class="timeline-tags">
+                <span>Linux Terminal</span>
+                <span>Web Servers</span>
+                <span>Server Management</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="timeline-item right reveal-fade">
+            <div class="timeline-dot text-purple"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="timeline-card cyber-glass-card" data-tilt>
+              <div class="timeline-meta">
+                <span class="timeline-phase">PHASE 04</span>
+                <span class="timeline-badge">CYBER DEFENSE</span>
+              </div>
+              <h3 class="timeline-title">Learning Cybersecurity Fundamentals</h3>
+              <p class="timeline-desc">
+                Mempelajari prinsip dasar keamanan informasi (CIA Triad), teknik scanning port untuk audit celah keamanan, 
+                konfigurasi firewall, serta etika pertahanan siber profesional.
+              </p>
+              <div class="timeline-tags">
+                <span>CIA Triad</span>
+                <span>Security Audit</span>
+                <span>Firewall Defenses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="timeline-item left reveal-fade">
+            <div class="timeline-dot text-green"><i class="fa-solid fa-rocket"></i></div>
+            <div class="timeline-card cyber-glass-card" data-tilt>
+              <div class="timeline-meta">
+                <span class="timeline-phase">PHASE 05</span>
+                <span class="timeline-badge">BUILD & INNOVATE</span>
+              </div>
+              <h3 class="timeline-title">Building Personal Projects & Continuous Learning</h3>
+              <p class="timeline-desc">
+                Mengintegrasikan seluruh pemahaman jaringan, server, keamanan, dan pemrograman ke dalam proyek nyata, 
+                portofolio interaktif, dan persiapan untuk tantangan teknologi masa depan.
+              </p>
+              <div class="timeline-tags">
+                <span>Interactive Web</span>
+                <span>Integrated Labs</span>
+                <span>Continuous Growth</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== CYBER DASHBOARD / SYSTEM MONITOR ==================== -->
+    <section id="monitor" class="monitor-section section-padding">
+      <div class="section-container">
+        
+        <!-- Section Header -->
+        <div class="section-title-box reveal-fade">
+          <div class="section-tag">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>TELEMETRY_HUD // 06</span>
+          </div>
+          <h2 class="section-heading">SYSTEM <span class="gradient-text">MONITOR</span></h2>
+          <div class="section-line"><span class="line-dot"></span></div>
+          <p class="section-subtitle">Real-time status dashboard dan pemantauan telemetri profil digital.</p>
+        </div>
+
+        <div class="dashboard-wrapper cyber-glass-card reveal-fade">
+          
+          <!-- Dashboard Top HUD Bar -->
+          <div class="dashboard-hud-top">
+            <div class="dash-node-badge">
+              <span class="pulse-beacon"></span>
+              <span>NODE_CLUSTER: <strong>RAFAEL-PRIMARY-ID</strong></span>
+            </div>
+            <div class="dash-clock-group">
+              <span class="clock-label">SYS_UPTIME:</span>
+              <span class="clock-val" id="monitor-uptime">00d 00h 00m 00s</span>
+            </div>
+            <div class="dash-crypto-badge">
+              <i class="fa-solid fa-lock text-cyan"></i> TLS 1.3 ENCRYPTED
+            </div>
+          </div>
+
+          <!-- Status Indicators 5-Grid -->
+          <div class="monitor-status-grid">
+            
+            <div class="status-box">
+              <div class="status-header">
+                <span class="status-title">Network Status</span>
+                <i class="fa-solid fa-network-wired text-cyan"></i>
+              </div>
+              <div class="status-main">
+                <span class="live-dot online"></span>
+                <span class="status-state text-cyan">ONLINE</span>
+              </div>
+              <div class="status-sub">Bandwidth: 1000 Mbps | 0% Loss</div>
+            </div>
+
+            <div class="status-box">
+              <div class="status-header">
+                <span class="status-title">Server Status</span>
+                <i class="fa-solid fa-server text-blue"></i>
+              </div>
+              <div class="status-main">
+                <span class="live-dot online"></span>
+                <span class="status-state text-blue">ONLINE</span>
+              </div>
+              <div class="status-sub">Load Average: 0.18, 0.22, 0.15</div>
+            </div>
+
+            <div class="status-box">
+              <div class="status-header">
+                <span class="status-title">System Status</span>
+                <i class="fa-solid fa-microchip text-green"></i>
+              </div>
+              <div class="status-main">
+                <span class="live-dot online"></span>
+                <span class="status-state text-green">STABLE</span>
+              </div>
+              <div class="status-sub">Integrity: 100% (0 Critical Errors)</div>
+            </div>
+
+            <div class="status-box">
+              <div class="status-header">
+                <span class="status-title">Security Level</span>
+                <i class="fa-solid fa-shield-halved text-purple"></i>
+              </div>
+              <div class="status-main">
+                <span class="live-dot active-shield"></span>
+                <span class="status-state text-purple">ACTIVE</span>
+              </div>
+              <div class="status-sub">Firewall: Strict • Intrusion: None</div>
+            </div>
+
+            <div class="status-box">
+              <div class="status-header">
+                <span class="status-title">Current Mode</span>
+                <i class="fa-solid fa-brain text-yellow"></i>
+              </div>
+              <div class="status-main">
+                <span class="live-dot learning"></span>
+                <span class="status-state text-yellow">LEARNING</span>
+              </div>
+              <div class="status-sub">Always Exploring New Horizons</div>
+            </div>
+
+          </div>
+
+          <!-- Dynamic Waveform & Real-Time Telemetry Stream -->
+          <div class="telemetry-chart-area">
+            <div class="chart-header">
+              <div class="chart-title"><i class="fa-solid fa-wave-square text-cyan"></i> PACKET STREAM TELEMETRY OSCILLOSCOPE</div>
+              <div class="chart-meta">SAMPLING RATE: 60Hz | LATENCY: 12ms</div>
+            </div>
+            <div class="canvas-chart-wrapper">
+              <canvas id="telemetry-canvas" height="120"></canvas>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="section-container">
+        
+        <!-- Section Header -->
+        <div class="section-title-box reveal-fade">
+          <div class="section-tag">
+            <i class="fa-solid fa-satellite-dish"></i>
+            <span>COMMUNICATION // 07</span>
+          </div>
+          <h2 class="section-heading">CONNECT WITH <span class="gradient-text">RAFAEL</span></h2>
+          <div class="section-line"><span class="line-dot"></span></div>
+          <p class="section-subtitle">Kirimkan sinyal pesan atau hubungi melalui saluran komunikasi digital di bawah ini.</p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Left: Contact Information & Social Channels -->
+          <div class="contact-info-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="card-header-bar">
+              <div class="card-badge"><i class="fa-solid fa-tower-broadcast"></i> TRANSMISSION CHANNELS</div>
+              <div class="card-sys-id">PROTOCOL: OPEN</div>
+            </div>
+
+            <p class="contact-lead-text">
+              Tertarik berdiskusi seputar jaringan, server Linux, cybersecurity, atau kolaborasi proyek teknologi? 
+              Silakan hubungi saya melalui form atau saluran media sosial berikut:
+            </p>
+
+            <!-- Social Links Grid -->
+            <div class="social-channels-list">
+              
+              <!-- GitHub -->
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-item-chip" title="GitHub Profile">
+                <div class="social-icon text-white"><i class="fa-brands fa-github"></i></div>
+                <div class="social-info">
+                  <span class="social-platform">GitHub</span>
+                  <span class="social-handle">@rafael-dev (placeholder)</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square arrow-icon"></i>
+              </a>
+
+              <!-- Instagram -->
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-item-chip" title="Instagram Profile">
+                <div class="social-icon text-purple"><i class="fa-brands fa-instagram"></i></div>
+                <div class="social-info">
+                  <span class="social-platform">Instagram</span>
+                  <span class="social-handle">@rafael (placeholder)</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square arrow-icon"></i>
+              </a>
+
+              <!-- Discord -->
+              <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="social-item-chip" title="Discord Handle">
+                <div class="social-icon text-blue"><i class="fa-brands fa-discord"></i></div>
+                <div class="social-info">
+                  <span class="social-platform">Discord</span>
+                  <span class="social-handle">rafael#0001 (placeholder)</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square arrow-icon"></i>
+              </a>
+
+              <!-- WhatsApp -->
+              <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="social-item-chip" title="WhatsApp Chat">
+                <div class="social-icon text-green"><i class="fa-brands fa-whatsapp"></i></div>
+                <div class="social-info">
+                  <span class="social-platform">WhatsApp</span>
+                  <span class="social-handle">+62 8xx-xxxx-xxxx</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square arrow-icon"></i>
+              </a>
+
+              <!-- Email Direct -->
+              <a href="mailto:rafael@example.com" class="social-item-chip" title="Direct Email">
+                <div class="social-icon text-cyan"><i class="fa-solid fa-envelope"></i></div>
+                <div class="social-info">
+                  <span class="social-platform">Email</span>
+                  <span class="social-handle">rafael@example.com</span>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square arrow-icon"></i>
+              </a>
+
+            </div>
+
+            <!-- Signal Status Pill -->
+            <div class="transmission-status-pill">
+              <span class="pill-ping"></span>
+              <span>LISTENING FOR INCOMING TRANSMISSIONS</span>
+            </div>
+
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="contact-form-card cyber-glass-card reveal-fade" data-tilt>
+            <div class="card-header-bar">
+              <div class="card-badge"><i class="fa-solid fa-envelope-open-text"></i> TRANSMIT MESSAGE</div>
+              <div class="card-sys-id">FORM: SECURE_V2</div>
+            </div>
+
+            <form id="cyber-contact-form" class="cyber-form" novalidate>
+              
+              <!-- Input: Name -->
+              <div class="form-group">
+                <label for="contact-name" class="form-label">
+                  <span class="label-code">[01]</span> YOUR NAME / IDENTIFIER <span class="req">*</span>
+                </label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-user input-icon"></i>
+                  <input type="text" id="contact-name" name="name" class="cyber-input" placeholder="Masukkan nama Anda..." required>
+                  <span class="input-corner"></span>
+                </div>
+              </div>
+
+              <!-- Input: Email -->
+              <div class="form-group">
+                <label for="contact-email" class="form-label">
+                  <span class="label-code">[02]</span> YOUR EMAIL ADDRESS <span class="req">*</span>
+                </label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-at input-icon"></i>
+                  <input type="email" id="contact-email" name="email" class="cyber-input" placeholder="contoh: nama@domain.com" required>
+                  <span class="input-corner"></span>
+                </div>
+              </div>
+
+              <!-- Input: Message -->
+              <div class="form-group">
+                <label for="contact-message" class="form-label">
+                  <span class="label-code">[03]</span> TRANSMISSION MESSAGE <span class="req">*</span>
+                </label>
+                <div class="input-wrapper textarea-wrapper">
+                  <i class="fa-solid fa-comment-dots input-icon"></i>
+                  <textarea id="contact-message" name="message" class="cyber-input cyber-textarea" rows="5" placeholder="Tuliskan pesan atau pertanyaan Anda di sini..." required></textarea>
+                  <span class="input-corner"></span>
+                </div>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="cyber-btn primary-cyber-btn submit-btn" id="btn-send-message">
+                <span class="btn-corner top-left"></span>
+                <span class="btn-corner bottom-right"></span>
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>SEND MESSAGE</span>
+              </button>
+
+              <!-- Live Submission Feedback Box -->
+              <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="cyber-footer">
+    <div class="section-container footer-container">
+      
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-hexagon small">
+            <span>R</span>
+          </div>
+          <span class="footer-brand-title">RAFAEL</span>
+        </div>
+        <div class="footer-tagline">
+          Cyber Enthusiast • Network Specialist • Technology Explorer
+        </div>
+        <div class="footer-back-to-top">
+          <a href="#hero" class="back-top-btn" id="back-top-btn" title="Back to Top" aria-label="Back to Top">
+            <i class="fa-solid fa-chevron-up"></i>
+            <span>TOP</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; 2026 <strong>RAFAEL</strong> &mdash; FUTURISTIC DIGITAL PROFILE. ALL RIGHTS RESERVED.
+        </p>
+        <p class="footer-subtext">
+          Built with curiosity, code &amp; technology.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div id="project-modal" class="cyber-modal-overlay" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="cyber-modal-card">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <i class="fa-solid fa-terminal text-cyan"></i>
+          <h3 id="modal-title" class="modal-title">PROJECT_NAME</h3>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Project Modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
